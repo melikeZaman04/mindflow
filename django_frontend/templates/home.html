@@ -1,0 +1,126 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}MindFlow - Ruh Sağlığı Günlüğü{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>
+            Duygularını Anla,<br>
+            <span>Kendini Keşfet</span>
+        </h1>
+        <p>
+            MindFlow ile günlük duygularını kaydet, yapay zeka destekli analizlerle 
+            ruh sağlığını takip et. Zihinsel sağlık yolculuğunda yanında olalım.
+        </p>
+        <div class="hero-buttons">
+            <a href="{% url 'journal' %}" class="btn btn-primary">
+                <i class="fas fa-pen-fancy"></i> Günlük Yaz
+            </a>
+            <a href="{% url 'analytics' %}" class="btn btn-secondary">
+                <i class="fas fa-chart-pie"></i> Analizleri Gör
+            </a>
+        </div>
+    </div>
+    
+    <div class="hero-visual">
+        <div class="mood-circle">
+            <div class="mood-ring ring-1"></div>
+            <div class="mood-ring ring-2"></div>
+            <div class="mood-ring ring-3"></div>
+            <div class="mood-emoji emoji-1">😊</div>
+            <div class="mood-emoji emoji-2">😌</div>
+            <div class="mood-emoji emoji-3">🥰</div>
+            <div class="mood-emoji emoji-4">💪</div>
+            <div class="mood-emoji emoji-5">✨</div>
+            <div class="mood-emoji emoji-6">🌟</div>
+            <div class="center-icon">
+                <i class="fas fa-brain"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="section-title">
+        <h2>Neden MindFlow?</h2>
+        <p>Ruh sağlığınızı takip etmenin en akıllı yolu</p>
+    </div>
+    
+    <div class="features-grid">
+        <div class="card glass-card feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-robot"></i>
+            </div>
+            <h3>Yapay Zeka Analizi</h3>
+            <p>Türkçe NLP modeli ile yazdığınız günlükler anında analiz edilir.</p>
+        </div>
+        
+        <div class="card glass-card feature-card">
+            <div class="feature-icon icon-green">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Detaylı Raporlar</h3>
+            <p>Haftalık ve aylık raporlarla duygusal değişimlerinizi takip edin.</p>
+        </div>
+        
+        <div class="card glass-card feature-card">
+            <div class="feature-icon icon-pink">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Gizlilik Öncelikli</h3>
+            <p>Verileriniz güvende. Tüm günlükleriniz şifrelenerek saklanır.</p>
+        </div>
+        
+        <div class="card glass-card feature-card">
+            <div class="feature-icon icon-teal">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <h3>Kişisel Öneriler</h3>
+            <p>Duygusal durumunuza göre kişiselleştirilmiş öneriler alın.</p>
+        </div>
+        
+        <div class="card glass-card feature-card">
+            <div class="feature-icon icon-yellow">
+                <i class="fas fa-history"></i>
+            </div>
+            <h3>Geçmiş Takibi</h3>
+            <p>Geçmiş günlüklerinize kolayca erişin ve ilerlemenizi görün.</p>
+        </div>
+        
+        <div class="card glass-card feature-card">
+            <div class="feature-icon icon-blue">
+                <i class="fas fa-hands-helping"></i>
+            </div>
+            <h3>Profesyonel Destek</h3>
+            <p>İhtiyaç duyduğunuzda profesyonel yardım kaynaklarına ulaşın.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="features">
+    <div class="section-title">
+        <h2>Projemiz Hakkında</h2>
+        <p>TÜBİTAK 2209-B destekli bilimsel araştırma projesi</p>
+    </div>
+    
+    <div class="stats-grid">
+        <div class="card glass-card stat-card">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Duygu Sınıfı</div>
+        </div>
+        <div class="card glass-card stat-card">
+            <div class="stat-value">%89</div>
+            <div class="stat-label">Model Doğruluğu</div>
+        </div>
+        <div class="card glass-card stat-card">
+            <div class="stat-value">🇹🇷</div>
+            <div class="stat-label">Türkçe NLP</div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+{
+  "mood_labels": [
+    "anksiyete",
+    "bipolar",
+    "depresyon",
+    "normal",
+    "stres"
+  ],
+  "severity_labels": [
+    "minimal",
+    "hafif",
+    "orta_agir"
+  ],
+  "lambda_sev": 0.4,
+  "base_model": "dbmdz/distilbert-base-turkish-cased",
+  "severity_mode": "3class"
+}

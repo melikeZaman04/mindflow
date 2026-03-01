@@ -1,0 +1,793 @@
+text,label,source
+"Patron arayacak diye telefona bakamıyorum, çok gerginim",anksiyete,boundary
+Bu sabah huzursuzluktan uyuyamıyorum,anksiyete,dsm5_augmented
+"Günlerdir i̇şe odaklanamıyorum, verimim çok düştü",depresyon,dsm5_augmented
+"Bugün güzel bir gün geçirdim. Yorucu bir hafta oldu ama dinlenince düzeliyor. İşte verimli oldum, akşam arkadaşlarla buluştuk. Meditasyon yaptım, zihnim çok rahatladı. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Egzersiz yaptım, kendimi enerjik hissediyorum.",normal,journal_template
+"Kafamda sürekli olumsuz senaryolar dönüyor, duramıyorum ve göğsümde sıkışma var, kalp krizi geçiriyorum sandım",anksiyete,dsm5_combined
+Geçen haftadan beri düşünceler yüzünden uyuyamıyorum,anksiyete,dsm5_augmented
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Kendime zaman ayıramıyorum, tükeniyorum. Evde de rahat edemiyorum, kafam sürekli işte. Gün 24 saat yetmiyor, yapılacaklar bitmiyor. Ne zaman biter bu. Sürekli bir şeylere yetişmeye çalışıyorum.",stres,journal_template
+"Son birkaç gündür her şeyi aynı anda yapmaya çalışıyorum, karmaşa",stres,dsm5_augmented
+"Düşüncelerim spirale giriyor, çıkamıyorum üstelik her an kötü bir haber alacakmış gibi hissediyorum",anksiyete,dsm5_combined
+"İş yükü altında eziliyorum. Teslim tarihleri yetişmiyor, panik içindeyim. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Her sabah kalkmak işkence, gitmek istemiyorum. Bu tempoda devam edemeyeceğim. Fiziksel ve mental olarak bitkin düştüm.",stres,journal_template
+Bir süredir yükseldikten sonra düşüş her seferinde daha zor,bipolar,dsm5_augmented
+"Son bir haftadır her şey çok ağır geliyor. Günde 12 saatten fazla uyuyorum ama hâlâ yorgunum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum. Bu döngüden çıkamıyorum. Oturup kalkmak bile yoruyor beni.",depresyon,journal_template
+"Sabahları uyandığımda yoğun bir üzüntü hissediyorum, gün boyu devam ediyor ayrıca yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin",depresyon,dsm5_combined
+"Bu aralar düşüncelerimi toparlayamıyorum, konsantre olamıyorum",depresyon,dsm5_augmented
+"Bir aydır başkalarına yük olduğumu düşünüyorum, olmasam daha iyi",depresyon,dsm5_augmented
+Bazen yoruluyorum ama genel olarak iyiyim,normal,boundary
+"Günlerdir ağlarken bile içimde bir huzursuzluk, durgunluk yok",bipolar,dsm5_augmented
+"Bu akşam dinlenmeye vakit yok, sürekli çalışmak zorundayım",stres,dsm5_augmented
+"Deadline yarın, ellerim titriyor ama çalışmaya devam",stres,boundary
+"Omuzlarım ve boynum çok gergin, ağrıyor",anksiyete,dsm5_base
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. İçimde bir sıkıntı var, rahat edemiyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Ne kadar uğraşsam da sakinleşemiyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Kafamda sürekli olumsuz senaryolar dönüyor, duramıyorum.",anksiyete,journal_template
+Modum saatler içinde bile değişebiliyor. manik dönemden sonra çöküş çok ağır oluyor,bipolar,dsm5_combined
+"Her zamanki gibi bir gündü, şikayet yok bunun yanında sağlıklı beslendim, spor yaptım, kendime baktım",normal,dsm5_combined
+"Her zamanki gibi bir gündü, şikayet yok. erken yattım, sabah dinlenmiş uyandım",normal,dsm5_combined
+"Bugün panik atak geçirdim sanırım. Vücudum uyuşuyor, his kaybı yaşıyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Her an kötü bir haber alacakmış gibi hissediyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Uyumadan önce kafam durmuyor, saatlerce düşünüyorum.",anksiyete,journal_template
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Kafam başka yerde, burada değilim sanki. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Düşünceler yüzünden uyuyamıyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Kaygılarım kontrolden çıktı, başa çıkamıyorum.",anksiyete,journal_template
+"Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum",bipolar,dsm5_base
+"Bugün verimli bir gün geçirdim, kendimle barışığım üstelik i̇şler yolunda gidiyor, stabil hissediyorum",normal,dsm5_combined
+Eskiden sevdiğim hiçbir şey artık bana zevk vermiyor,depresyon,dsm5_base
+"Dün 3 saat uyudum enerjiktim, bugün 12 saat uyudum hala yorgunum",bipolar,boundary
+"Doğada yürüyüş yaptım, kafam çok açıldı bunun yanında bugün kendimi gayet iyi hissediyorum, her şey yolunda",normal,dsm5_combined
+"Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş",bipolar,dsm5_base
+"Kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim üstelik uyku düzenim tamamen bozuldu, gece gündüz karıştı",depresyon,dsm5_combined
+"Ailemle güzel bir yemek yedik, huzurluyum",normal,dsm5_base
+"Zihnimde sürekli endişeler dönüyor, iş yapamıyorum ve düşüncelerim spirale giriyor, çıkamıyorum",anksiyete,dsm5_combined
+Günde 12 saatten fazla uyuyorum ama hâlâ yorgunum,depresyon,dsm5_base
+"Ağlarken bile içimde bir huzursuzluk, durgunluk yok, kendimi durduramıyorum, sürekli bir şeyler yapmalıyım",bipolar,dsm5_combined
+"Bugün güzel bir gün geçirdim. Meditasyon yaptım, zihnim çok rahatladı. İşte verimli oldum, akşam arkadaşlarla buluştuk. Erken yattım, sabah dinlenmiş uyandım. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Hayatın iniş çıkışları normal, başa çıkabiliyorum.",normal,journal_template
+"Son bir haftadır her şey çok ağır geliyor. Başkalarına yük olduğumu düşünüyorum, olmasam daha iyi. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Okuduğumu anlayamıyorum, zihnim sürekli dağılıyor. Bu döngüden çıkamıyorum. Evden çıkmak için kendimi zorluyorum ama yapamıyorum.",depresyon,journal_template
+"Geçen haftadan beri bugün kendimi gayet iyi hissediyorum, her şey yolunda",normal,dsm5_augmented
+"İş yükü altında eziliyorum, başa çıkamıyorum",stres,dsm5_base
+"Son birkaç gün çok gariptim. Bir gün her şeyi yapabileceğimi hissediyorum, ertesi gün yaprak gibi. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Haftalardır çok enerjiktim, şimdi yerden kalkamıyorum. Bu iniş çıkışlar beni bitiriyor. Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş.",bipolar,journal_template
+"Dün gece çok az uyudum ama hiç yorgun değilim. Kafam çok hızlı çalışıyor ama içim karanlık. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor. Ama geçen ay yerden kalkamıyordum. Dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım.",bipolar,journal_template
+"Bugün ailemle güzel bir yemek yedik, huzurluyum",normal,dsm5_augmented
+"Bugün yine o karanlık bulut üzerimde. Temizlik, düzen hiçbir şey yapamıyorum. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Geleceğe dair hiçbir umudum kalmadı. Kimseyle konuşmak istemiyorum. Telefonlara cevap vermiyorum, mesajları okumuyorum.",depresyon,journal_template
+"Her şey acil, öncelik belirleyemiyorum",stres,dsm5_base
+"Kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim",bipolar,dsm5_base
+"Müzik dinlemek, film izlemek, hiçbir şey mutlu etmiyor",depresyon,dsm5_base
+"Genel olarak çok kötüyüm, ara sıra umut beliriyor sonra batıyorum",depresyon,boundary
+"Son birkaç gün çok gariptim. Çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor. Bu iniş çıkışlar beni bitiriyor. Uyku 3-4 saat yetiyor, enerjim bitmiyor.",bipolar,journal_template
+"Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi oysa güne güzel başladım, motivasyonum yerinde",normal,dsm5_combined
+"Güne güzel başladım, motivasyonum yerinde çünkü hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi",normal,dsm5_combined
+"Son zamanlarda gün 24 saat yetmiyor, yapılacaklar bitmiyor",stres,dsm5_augmented
+"Bir aydır kitap okudum, kendimi geliştirdim",normal,dsm5_augmented
+Son zamanlarda tanımadığım insanlarla konuşmak panik yapıyor,anksiyete,dsm5_augmented
+"Midem sürekli bulanıyor, yiyemiyorum ama stres baş ağrısı çok şiddetli, ilaç bile kesmiyor",stres,dsm5_combined
+"Duygularım bir roller coaster gibi, kontrol edemiyorum",bipolar,dsm5_base
+"Bir aydır çok fazla kahve içiyorum, yoksa ayakta duramıyorum",stres,dsm5_augmented
+"İçimde bir sıkıntı var, rahat edemiyorum, tanımadığım insanlarla konuşmak panik yapıyor",anksiyete,dsm5_combined
+Yükseldikten sonra düşüş her seferinde daha zor,bipolar,dsm5_base
+"İnişli çıkışlı bir hayat yaşıyorum, dengesizim",bipolar,dsm5_base
+"Bugün panik atak geçirdim sanırım. Nefes alamıyorum, boğuluyormuşum gibi hissediyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Vücudum sürekli gergin, gevşeyemiyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Aniden çok yoğun bir korku sardı beni, sebepsiz.",anksiyete,journal_template
+"Bugün panik atak geçirdim sanırım. Her an bayılacakmışım gibi hissediyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Aniden kalbim çok hızlı çarpmaya başladı, ölüyorum sandım. Şimdi biraz daha iyiyim ama hala tedirginim. Kaygılarım kontrolden çıktı, başa çıkamıyorum.",anksiyete,journal_template
+Tanımadığım insanlarla konuşmak panik yapıyor,anksiyete,dsm5_base
+"Bazen her şeyi yapmak istiyorum, çoğu zaman hiçbir şey",bipolar,boundary
+Son zamanlarda aynı anda hem çok enerjik hem çok mutsuzum,bipolar,dsm5_augmented
+Son dönemde kendime bakmak anlamsız geliyor,depresyon,dsm5_augmented
+"Geçen haftadan beri çok çabuk sinirleniyorum, tahammülüm kalmadı",anksiyete,dsm5_augmented
+"Hayatım roller coaster. Yukarı çıkarken harika, her şey mümkün. Ama iniş geliyor ve çok uzun sürüyor. Yukarıdaki hataların bedelini aşağıda ödüyorum.",bipolar,long_complex
+"Bu hafta işler yoğundu ama yönetebildim. Birkaç gece geç kaldım ama hafta sonu dinlendim. Arkadaşlarla buluştuk, güzel vakit geçirdik. Pazartesi başlayacak ama şimdilik keyifliyim.",normal,long_complex
+"Sabahları uyandığımda yoğun bir üzüntü hissediyorum, gün boyu devam ediyor çünkü yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin",depresyon,dsm5_combined
+"İçimde bir sıkıntı var, rahat edemiyorum hatta stres beni fiziksel olarak da çok etkiliyor",anksiyete,dsm5_combined
+"Kaslarım çok gergin, sırtım ağrıyor",stres,dsm5_base
+"Normal bir gündü, şikayet yok. Egzersiz yaptım, kendimi enerjik hissediyorum. Sabah spor yaptım, gün boyu enerjik hissettim. Her zamanki gibi bir gündü, şikayet yok. Akşam kitap okuyorum, huzurluyum. Erken yattım, sabah dinlenmiş uyandım.",normal,journal_template
+"Geçmişte yaptığım hatalar kafamdan çıkmıyor, kendimi affedemiyorum",depresyon,dsm5_base
+"Erken yattım, sabah dinlenmiş uyandım, güne güzel başladım, motivasyonum yerinde",normal,dsm5_combined
+"Bu sabah sağlıklı beslendim, spor yaptım, kendime baktım",normal,dsm5_augmented
+"Son birkaç gündür midem sürekli bulanıyor, yiyemiyorum",stres,dsm5_augmented
+"Son bir haftadır meditasyon yaptım, zihnim çok rahatladı",normal,dsm5_augmented
+"Her şeyi ağır çekimde yapıyorum, enerjim yok",depresyon,dsm5_base
+"Kendime bakmak anlamsız geliyor hatta günlerdir duş almadım, umurumda değil",depresyon,dsm5_combined
+"Dün gece çok az uyudum ama hiç yorgun değilim. Çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Uykusuzum ama yorgunum, enerjik ama umutsuzum. Ama geçen ay yerden kalkamıyordum. Kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim.",bipolar,journal_template
+"Bir süredir yarınlar için hiçbir planım yok, anlamsız geliyor",depresyon,dsm5_augmented
+Sabah kalktığımda bile bitkin hissediyorum üstelik basit kararlar bile vermekte zorlanıyorum,depresyon,dsm5_combined
+"Çoğunlukla yataktan çıkmak istemiyorum, nadiren çıkasım geliyor",depresyon,boundary
+"Toplantıdan önce hazırlandım, her şeyi düşündüm. Ama sordular, dondum kaldım. Sonra saatlerce o anı düşündüm. Herkes fark etmiştir. Bir dahaki toplantıda daha kötü olacak.",anksiyete,long_complex
+"Bu akşam uyumadan önce kafam durmuyor, saatlerce düşünüyorum",anksiyete,dsm5_augmented
+"Endişelerimi durduramıyorum, kafam hiç susmuyorum",anksiyete,dsm5_base
+"Ailemle güzel bir yemek yedik, huzurluyum fakat bazen kaygılanıyorum ama kontrol altında",normal,dsm5_combined
+"Her şey acil, öncelik belirleyemiyorum. verimim düştü, yetiştiremiyorum, stres artıyor",stres,dsm5_combined
+"Haftalardır omuzlarım ve boynum çok gergin, ağrıyor",anksiyete,dsm5_augmented
+"Sağlıklı beslendim, spor yaptım, kendime baktım",normal,dsm5_base
+"Stres yüzünden kilo aldım çünkü patron sürekli baskı yapıyor, dayanamıyorum",stres,dsm5_combined
+Çukurdan çıkıyorum sandığımda geri düşüyorum,depresyon,boundary
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Stres yüzünden ailemle kavga ediyorum. Evde de rahat edemiyorum, kafam sürekli işte. Bağışıklığım düştü, sürekli hastalanıyorum. Ne zaman biter bu. Zaman akıp gidiyor, hiçbir şey yapamıyorum.",stres,journal_template
+"Enerjim öngörülmez, bazen her şeyi yapabilirim sonra hiçbir şey",bipolar,boundary
+"Son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok",bipolar,dsm5_base
+"Geçen haftadan beri her şey gri görünüyor, içimde sürekli bir ağırlık var",depresyon,dsm5_augmented
+"Belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum bunun yanında vücudum uyuşuyor, his kaybı yaşıyorum",anksiyete,dsm5_combined
+"Son bir haftadır ne çok mutlu ne çok üzgün, ortada bir yerdeyim",normal,dsm5_augmented
+"Sağlıklı beslendim, spor yaptım, kendime baktım bunun yanında arkadaşlarımla güzel vakit geçirdim, keyfim yerinde",normal,dsm5_combined
+"Kabuslar görüyorum, uyumaktan korkuyorum",depresyon,dsm5_base
+Biraz gergin gündü ama akşam rahatladım,normal,boundary
+"Bir süredir o kadar iyi hissediyordum ki, bu düşüş daha da zor",bipolar,dsm5_augmented
+"Patron bir şey istedi, müşteri başka, ekip arkadaşı yardım bekliyor. Hepsine yetişmeye çalışıyorum ama kalite düşüyor. Kalite düşünce daha çok iş çıkıyor. Kısır döngüdeyim.",stres,long_complex
+Bugün eskiden sevdiğim hiçbir şey artık bana zevk vermiyor,depresyon,dsm5_augmented
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Vücudum sürekli gergin, gevşeyemiyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Kaygılarım kontrolden çıktı, başa çıkamıyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum.",anksiyete,journal_template
+"Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi",normal,dsm5_base
+"Vücudum uyuşuyor, his kaybı yaşıyorum bunun yanında herkesin beni izlediğini, eleştirdiğini hissediyorum",anksiyete,dsm5_combined
+"Bu sabah ruh halim çok hızlı değişiyor, kendim bile şaşırıyorum",bipolar,dsm5_augmented
+"Stres beni fiziksel olarak da çok etkiliyor çünkü kontrolü kaybediyorum, deliriyorum sanki",anksiyete,dsm5_combined
+"Bugün panik atak geçirdim sanırım. Kafam başka yerde, burada değilim sanki. Bir anda nefesim kesildi, kalbim çok hızlı attı. Kafamda sürekli olumsuz senaryolar dönüyor, duramıyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum.",anksiyete,journal_template
+"Yoğun tempoda çalışıyorum, bazen panik ama duramam",stres,boundary
+"Haftalardır hafızam çok zayıfladı, her şeyi unutuyorum",depresyon,dsm5_augmented
+"Son dönemde günlerdir duş almadım, umurumda değil",depresyon,dsm5_augmented
+"İş yükü altında eziliyorum. Her sabah kalkmak işkence, gitmek istemiyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Çok fazla kahve içiyorum, yoksa ayakta duramıyorum. Bu tempoda devam edemeyeceğim. Stres yüzünden kilo aldım.",stres,journal_template
+"Bugün güzel bir gün geçirdim. Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi. İşte verimli oldum, akşam arkadaşlarla buluştuk. Normal tempoda bir gün, dengeli geçti. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Zorluklar var ama üstesinden geliyorum.",normal,journal_template
+"Fiziksel ve mental olarak bitkin düştüm bunun yanında zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_combined
+"Dün gece çok az uyudum ama hiç yorgun değilim. Aynı anda hem çok enerjik hem çok mutsuzum. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Modum saatler içinde bile değişebiliyor. Ama geçen ay yerden kalkamıyordum. Yükseldikten sonra düşüş her seferinde daha zor.",bipolar,journal_template
+"Kaygı yüzünden hiçbir şeye odaklanamıyorum, çenem kasılıyor, dişlerimi sıkıyorum",anksiyete,dsm5_combined
+"Verimim düştü, yetiştiremiyorum, stres artıyor ayrıca patron sürekli baskı yapıyor, dayanamıyorum",stres,dsm5_combined
+"Normal bir gündü, şikayet yok. Zorluklar var ama üstesinden geliyorum. Sabah spor yaptım, gün boyu enerjik hissettim. Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi. Akşam kitap okuyorum, huzurluyum. Biraz stresli bir dönem ama idare edebiliyorum.",normal,journal_template
+Mükemmel değil ama şikayet etmiyorum,normal,boundary
+Bir süredir i̇çimdeki bu boşluk hissi dayanılmaz boyutlara ulaştı,depresyon,dsm5_augmented
+"Bugün panik atak geçirdim sanırım. Her an kötü bir haber alacakmış gibi hissediyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Kaygı yüzünden hiçbir şeye odaklanamıyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Topluluk içinde yargılanacağımdan çok korkuyorum.",anksiyete,journal_template
+"Ne kadar uğraşsam da sakinleşemiyorum bunun yanında geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum",anksiyete,dsm5_combined
+"Geçen haftadan beri enerjim tamamen tükendi, hiçbir şey yapamıyorum",depresyon,dsm5_augmented
+"Bugün yine o karanlık bulut üzerimde. Sabahları uyandığımda yoğun bir üzüntü hissediyorum, gün boyu devam ediyor. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Hobilerimi tamamen bıraktım, artık ilgimi çekmiyor. Kimseyle konuşmak istemiyorum. Kabuslar görüyorum, uyumaktan korkuyorum.",depresyon,journal_template
+"Bazen enerjim tavanda, çoğu zaman yerden kalkamıyorum",bipolar,boundary
+"Dün gece çok az uyudum ama hiç yorgun değilim. Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Bir ay önce uçuyordum, şimdi en derin çukurdayım. Ama geçen ay yerden kalkamıyordum. Fikirlerim çok hızlı geliyor, yetişemiyorum.",bipolar,journal_template
+"Son dönemde kontrolü kaybediyorum, deliriyorum sanki",anksiyete,dsm5_augmented
+"Sabah uyandığımda yine o ağırlık vardı içimde. Gün boyunca bir şeyler yapmaya çalıştım ama beceremiyorum. Akşama doğru biraz daha kötü oldum. Yatarken düşündüm, belki yarın farklı olur dedim ama inanmıyorum artık.",depresyon,long_complex
+"Haftalardır uyku 3-4 saat yetiyor, enerjim bitmiyor",bipolar,dsm5_augmented
+"Herkes acil diyor, başım dönüyor bazen",stres,boundary
+Sürekli bir şeylere yetişmeye çalışıyorum,stres,dsm5_base
+"Başkalarına yük olduğumu düşünüyorum, olmasam daha iyi. kabuslar görüyorum, uyumaktan korkuyorum",depresyon,dsm5_combined
+"Stres beni fiziksel olarak da çok etkiliyor oysa çok çabuk sinirleniyorum, tahammülüm kalmadı",anksiyete,dsm5_combined
+"Son bir haftadır okuduğumu anlayamıyorum, zihnim sürekli dağılıyor",depresyon,dsm5_augmented
+"Uykusuzum ama yorgunum, enerjik ama umutsuzum",bipolar,dsm5_base
+Bu sabah geleceğe dair hiçbir umudum kalmadı,depresyon,dsm5_augmented
+"Stres baş ağrısı çok şiddetli, ilaç bile kesmiyor",stres,dsm5_base
+"Bir aydır küçük şeylere bile sevinebiliyorum, şükrediyorum",normal,dsm5_augmented
+Bu akşam bir felaket olacakmış gibi hissediyorum,anksiyete,dsm5_augmented
+Bugün stres beni fiziksel olarak da çok etkiliyor,anksiyete,dsm5_augmented
+"Son bir haftadır her şey çok ağır geliyor. Bugün içimde derin bir hüzün var, hiçbir şey bu karanlığı dağıtamıyor. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. İnsanlardan kaçıyorum, sosyal ortamlardan uzak duruyorum. Bu döngüden çıkamıyorum. Hiçbir şeyi başaramıyorum, tam bir başarısızım.",depresyon,journal_template
+"Sunum yapacağım ama hazır değilim, hem stres hem korku",anksiyete,boundary
+"Geçen haftadan beri güne güzel başladım, motivasyonum yerinde",normal,dsm5_augmented
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Stres altında düzgün düşünemiyorum. Evde de rahat edemiyorum, kafam sürekli işte. İşten soğudum, motivasyonum sıfır. Ne zaman biter bu. Verimim düştü, yetiştiremiyorum, stres artıyor.",stres,journal_template
+"Egzersiz yaptım, kendimi enerjik hissediyorum hatta bugün verimli bir gün geçirdim, kendimle barışığım",normal,dsm5_combined
+İçimdeki karanlık geçici dağılıyor ama hep geri dönüyor,depresyon,boundary
+Enerji dalgalanmaları var ama genelde dipte,depresyon,boundary
+Bazı günler zor oluyor ama genel olarak iyiyim,normal,dsm5_base
+"İş bitmeyecek gibi, içimde sıkıntı var ama devam",stres,boundary
+"Dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım çünkü modum saatler içinde bile değişebiliyor",bipolar,dsm5_combined
+"Bugün güzel bir gün geçirdim. Bugün verimli bir gün geçirdim, kendimle barışığım. İşte verimli oldum, akşam arkadaşlarla buluştuk. Sakin bir gün geçti, özel bir durum olmadı. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Normal tempoda bir gün, dengeli geçti.",normal,journal_template
+"Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş fakat kendimi durduramıyorum, sürekli bir şeyler yapmalıyım",bipolar,dsm5_combined
+"Midem sürekli bulanıyor, yiyemiyorum",stres,dsm5_base
+"Kimseyle konuşmak istemiyorum, yalnız kalmak istiyorum",depresyon,dsm5_base
+Bir süredir yaptığım işin anlamını sorgulamaya başladım,stres,dsm5_augmented
+Son dönemde sürekli bir şeylere yetişmeye çalışıyorum,stres,dsm5_augmented
+"Vücudum kurşun gibi ağır, kımıldamak istemiyorum",depresyon,dsm5_base
+Bir aydır i̇leride güzel günler göreceğimi düşünemiyorum,depresyon,dsm5_augmented
+"Hayattan zevk alamıyorum, geçici mutluluklar tatmin etmiyor",depresyon,boundary
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Endişelerimi durduramıyorum, kafam hiç susmuyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Gerginlikten çevremdekilere de kötü davranıyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Ellerim titriyor, terliyorum, çok kötü hissediyorum.",anksiyete,journal_template
+"Normal bir gündü, şikayet yok. İşler yolunda gidiyor, stabil hissediyorum. Sabah spor yaptım, gün boyu enerjik hissettim. Rutin işlerimi hallettim, her şey standart. Akşam kitap okuyorum, huzurluyum. Normal tempoda bir gün, dengeli geçti.",normal,journal_template
+"İş çok yoğun, bazen nefes alamıyorum gibi hissediyorum",stres,boundary
+"Son zamanlarda haftalardır çok enerjiktim, şimdi yerden kalkamıyorum",bipolar,dsm5_augmented
+"İşler yolunda gidiyor, stabil hissediyorum",normal,dsm5_base
+"Temizlik, düzen hiçbir şey yapamıyorum",depresyon,dsm5_base
+Topluluk içinde yargılanacağımdan çok korkuyorum,anksiyete,dsm5_base
+"Bugün zihnimde sürekli endişeler dönüyor, iş yapamıyorum",anksiyete,dsm5_augmented
+"Birden çok projeye başladım, hepsini bitireceğim ve bir ay önce uçuyordum, şimdi en derin çukurdayım",bipolar,dsm5_combined
+"İşe odaklanamıyorum, verimim çok düştü",depresyon,dsm5_base
+"Genel tablo kötü, küçük iyileşmeler aldatıcı",depresyon,boundary
+"Bir süredir temizlik, düzen hiçbir şey yapamıyorum",depresyon,dsm5_augmented
+"Bir aydır doğada yürüyüş yaptım, kafam çok açıldı",normal,dsm5_augmented
+En basit işler bile beni çok yoruyor,depresyon,dsm5_base
+Sürekli bir şeylerin kötü gideceği hissine kapılıyorum,anksiyete,dsm5_base
+Bu aralar problemler var ama çözüm odaklı düşünebiliyorum,normal,dsm5_augmented
+"Tamamen tükendim, devam edemiyorum",stres,dsm5_base
+"Kafam çok hızlı çalışıyor ama içim karanlık fakat fikirlerim çok hızlı geliyor, yetişemiyorum",bipolar,dsm5_combined
+"Bugün güzel bir gün geçirdim. Erken yattım, sabah dinlenmiş uyandım. İşte verimli oldum, akşam arkadaşlarla buluştuk. Bazen kaygılanıyorum ama kontrol altında. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Doğada yürüyüş yaptım, kafam çok açıldı.",normal,journal_template
+Ne kadar uğraşsam da sakinleşemiyorum,anksiyete,dsm5_base
+"Ne çok mutlu ne çok üzgün, ortada bir yerdeyim",normal,dsm5_base
+"Her şey benim hatam gibi geliyor, sürekli kendimi suçluyorum",depresyon,dsm5_base
+"Egzersiz yaptım, kendimi enerjik hissediyorum oysa ne çok mutlu ne çok üzgün, ortada bir yerdeyim",normal,dsm5_combined
+Son birkaç gündür ne kadar uğraşsam da sakinleşemiyorum,anksiyete,dsm5_augmented
+"Gerginlikten çevremdekilere de kötü davranıyorum hatta geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum",anksiyete,dsm5_combined
+"Bugün panik atak geçirdim sanırım. Topluluk içinde yargılanacağımdan çok korkuyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. En küçük şeyde patlıyorum, kendimi kontrol edemiyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Ne kadar uğraşsam da sakinleşemiyorum.",anksiyete,journal_template
+Problemler var ama çözüm odaklı düşünebiliyorum,normal,dsm5_base
+"Normal bir gündü, şikayet yok. Arkadaşlarımla güzel vakit geçirdim, keyfim yerinde. Sabah spor yaptım, gün boyu enerjik hissettim. İşler yolunda gidiyor, stabil hissediyorum. Akşam kitap okuyorum, huzurluyum. Ailemle güzel bir yemek yedik, huzurluyum.",normal,journal_template
+"Sürekli bir yorgunluk hissi var, dinlensem de geçmiyor ve her şeyi ağır çekimde yapıyorum, enerjim yok",depresyon,dsm5_combined
+"Son bir haftadır bir ay önce uçuyordum, şimdi en derin çukurdayım",bipolar,dsm5_augmented
+"Arkadaşlarımla güzel vakit geçirdim, keyfim yerinde bunun yanında güne güzel başladım, motivasyonum yerinde",normal,dsm5_combined
+"Haftalardır kaslarım çok gergin, sırtım ağrıyor",stres,dsm5_augmented
+"Doğada yürüyüş yaptım, kafam çok açıldı",normal,dsm5_base
+Kendime bakmak anlamsız geliyor,depresyon,dsm5_base
+"Kabuslar görüyorum, uyumaktan korkuyorum oysa oturup kalkmak bile yoruyor beni",depresyon,dsm5_combined
+"İş yükü altında eziliyorum. Kendime zaman ayıramıyorum, tükeniyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. İşte sürekli bir koşuşturma, duramıyorum. Bu tempoda devam edemeyeceğim. Stres yüzünden ailemle kavga ediyorum.",stres,journal_template
+"Geleceğe dair hiçbir umudum kalmadı çünkü vücudum kurşun gibi ağır, kımıldamak istemiyorum",depresyon,dsm5_combined
+"Deadline'lar üst üste geldi, nefes alamıyorum",stres,dsm5_base
+Sosyal ortamlarda kendimi çok garip hissediyorum,anksiyete,dsm5_base
+"Son birkaç gün çok gariptim. Kafam çok hızlı çalışıyor ama içim karanlık. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. O kadar iyi hissediyordum ki, bu düşüş daha da zor. Bu iniş çıkışlar beni bitiriyor. Modum saatler içinde bile değişebiliyor.",bipolar,journal_template
+"Son birkaç gündür zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_augmented
+İşler biraz stresli ama başa çıkabiliyorum,normal,boundary
+"Kendime zaman ayıramıyorum, tükeniyorum hatta stres altında düzgün düşünemiyorum",stres,dsm5_combined
+"Normal bir gündü, şikayet yok. Bazen kaygılanıyorum ama kontrol altında. Sabah spor yaptım, gün boyu enerjik hissettim. Meditasyon yaptım, zihnim çok rahatladı. Akşam kitap okuyorum, huzurluyum. Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi.",normal,journal_template
+"Son zamanlarda para harcama kontrolsüz, alışveriş yapma dürtüsü çok yoğun",bipolar,dsm5_augmented
+"Bugün panik atak geçirdim sanırım. Gece kaygıyla uyanıyorum, ter içindeyim. Bir anda nefesim kesildi, kalbim çok hızlı attı. Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor. Şimdi biraz daha iyiyim ama hala tedirginim. Huzursuzluktan uyuyamıyorum.",anksiyete,journal_template
+"Biraz stresli bir dönem ama idare edebiliyorum ayrıca bugün kendime zaman ayırdım, çok iyi geldi",normal,dsm5_combined
+"Son bir haftadır her şey çok ağır geliyor. Bu durumdan hiç çıkamayacakmışım gibi hissediyorum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Günlerdir duş almadım, umurumda değil. Bu döngüden çıkamıyorum. Basit kararlar bile vermekte zorlanıyorum.",depresyon,journal_template
+"Bu aralar kimseyle konuşmak istemiyorum, yalnız kalmak istiyorum",depresyon,dsm5_augmented
+"Son birkaç gündür normal tempoda bir gün, dengeli geçti",normal,dsm5_augmented
+"Tamamen tükendim, devam edemiyorum fakat kendime zaman ayıramıyorum, tükeniyorum",stres,dsm5_combined
+"O kadar iyi hissediyordum ki, bu düşüş daha da zor",bipolar,dsm5_base
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Huzursuzluktan uyuyamıyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Kontrolü kaybediyorum, deliriyorum sanki.",anksiyete,journal_template
+Bu durumdan hiç çıkamayacakmışım gibi hissediyorum,depresyon,dsm5_base
+"Bu aralar kendime zaman ayıramıyorum, tükeniyorum",stres,dsm5_augmented
+"Bağışıklığım düştü, sürekli hastalanıyorum",stres,dsm5_base
+Stres yüzünden kilo aldım. fiziksel ve mental olarak bitkin düştüm,stres,dsm5_combined
+"Son bir haftadır dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım",bipolar,dsm5_augmented
+Huzursuzluktan uyuyamıyorum,anksiyete,dsm5_base
+"Bugün genel olarak mutluyum, hayatımdan memnunum",normal,dsm5_augmented
+"Bugün içimde derin bir hüzün var, hiçbir şey bu karanlığı dağıtamıyor",depresyon,dsm5_base
+"Dün gece çok az uyudum ama hiç yorgun değilim. Son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Uyku 3-4 saat yetiyor, enerjim bitmiyor. Ama geçen ay yerden kalkamıyordum. Birden çok projeye başladım, hepsini bitireceğim.",bipolar,journal_template
+"Kaslarım çok gergin, sırtım ağrıyor üstelik performans beklentileri çok yüksek, yetemiyorum",stres,dsm5_combined
+"Bu aralar i̇şte sürekli bir koşuşturma, duramıyorum",stres,dsm5_augmented
+"En küçük şeyde patlıyorum, kendimi kontrol edemiyorum ayrıca kontrolü kaybediyorum, deliriyorum sanki",anksiyete,dsm5_combined
+"Dinlenmeye vakit yok, sürekli çalışmak zorundayım",stres,dsm5_base
+"Son zamanlarda hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi",normal,dsm5_augmented
+"Bu akşam vücudum sürekli gergin, gevşeyemiyorum",anksiyete,dsm5_augmented
+"İniş çıkışlı hayat, inişler daha uzun sürüyor",bipolar,boundary
+"Zihnimde sürekli endişeler dönüyor, iş yapamıyorum",anksiyete,dsm5_base
+"Ara sıra süper hissediyorum, sonra haftalarca kötü",bipolar,boundary
+Geçen haftadan beri fiziksel ve mental olarak bitkin düştüm,stres,dsm5_augmented
+"Uzun süredir sürekli bir yorgunluk hissi var, dinlensem de geçmiyor",depresyon,dsm5_augmented
+"Son birkaç gün çok gariptim. Para harcama kontrolsüz, alışveriş yapma dürtüsü çok yoğun. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum. Bu iniş çıkışlar beni bitiriyor. Ruh halim çok hızlı değişiyor, kendim bile şaşırıyorum.",bipolar,journal_template
+Sabah yataktan kalkmak için saatlerce mücadele ediyorum,depresyon,dsm5_base
+"Sabah kalktığımda bile bitkin hissediyorum ama ailemle bile görüşmek istemiyorum, onları da üzüyorum",depresyon,dsm5_combined
+"Yerinde duramıyorum, sürekli bir tedirginlik var bunun yanında göğsümde sıkışma var, kalp krizi geçiriyorum sandım",anksiyete,dsm5_combined
+"Bu sabah yemek yemeyi unutuyorum, iştahım yok zaten",depresyon,dsm5_augmented
+"Kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim",depresyon,dsm5_base
+"Son zamanlarda ellerim titriyor, terliyorum, çok kötü hissediyorum",anksiyete,dsm5_augmented
+Dış görünüşüm umurumda değil artık,depresyon,dsm5_base
+Son dönemde oturup kalkmak bile yoruyor beni,depresyon,dsm5_augmented
+"Dün gece çok az uyudum ama hiç yorgun değilim. Yükseldikten sonra düşüş her seferinde daha zor. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor. Ama geçen ay yerden kalkamıyordum. Uykusuzum ama yorgunum, enerjik ama umutsuzum.",bipolar,journal_template
+"Fikirlerim çok hızlı geliyor, yetişemiyorum",bipolar,dsm5_base
+Bugün zorluklar var ama üstesinden geliyorum,normal,dsm5_augmented
+"Son zamanlarda geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum",anksiyete,dsm5_augmented
+"Dün gece çok az uyudum ama hiç yorgun değilim. Kendimi durduramıyorum, sürekli bir şeyler yapmalıyım. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım. Ama geçen ay yerden kalkamıyordum. Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor.",bipolar,journal_template
+"Toplantı yaklaşıyor ve hazır değilim, kalbim hızlanıyor",anksiyete,boundary
+"Bir ay önce uçuyordum, şimdi en derin çukurdayım çünkü riskli davranışlar sergiliyorum, sonuçları düşünmüyorum",bipolar,dsm5_combined
+"Bu akşam stres baş ağrısı çok şiddetli, ilaç bile kesmiyor",stres,dsm5_augmented
+"Uyku 3-4 saat yetiyor, enerjim bitmiyor, çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum",bipolar,dsm5_combined
+Bazen kaygılanıyorum ama kontrol altında,normal,dsm5_base
+Son bir haftadır sabah çok enerjikken akşam yıkılıyorum,bipolar,dsm5_augmented
+"Kabuslar görüyorum, uyumaktan korkuyorum ama başkalarına yük olduğumu düşünüyorum, olmasam daha iyi",depresyon,dsm5_combined
+"Dış görünüşüm umurumda değil artık, eskiden sevdiğim hiçbir şey artık bana zevk vermiyor",depresyon,dsm5_combined
+"Uzun süredir mutsuzum, nadir anlar dışında gülümsemiyorum",depresyon,boundary
+"Bir aydır i̇nsanlardan kaçıyorum, sosyal ortamlardan uzak duruyorum",depresyon,dsm5_augmented
+"Bugün biraz yoğundu ama hallettim, şimdi dinleniyorum",normal,boundary
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Çok fazla kahve içiyorum, yoksa ayakta duramıyorum. Evde de rahat edemiyorum, kafam sürekli işte. Yaptığım işin anlamını sorgulamaya başladım. Ne zaman biter bu. Herkes bir şey istiyor, parçalanacağım.",stres,journal_template
+"Bugün güzel bir gün geçirdim. Egzersiz yaptım, kendimi enerjik hissediyorum. İşte verimli oldum, akşam arkadaşlarla buluştuk. Bugün kendime zaman ayırdım, çok iyi geldi. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Kitap okudum, kendimi geliştirdim.",normal,journal_template
+"Dün gece çok az uyudum ama hiç yorgun değilim. Bir gün her şeyi yapabileceğimi hissediyorum, ertesi gün yaprak gibi. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum. Ama geçen ay yerden kalkamıyordum. O kadar iyi hissediyordum ki, bu düşüş daha da zor.",bipolar,journal_template
+"Her şey çok fazla geliyor, bunalıyorum",stres,dsm5_base
+"Çoğu gün hiç enerjim yok, nadiren iyi günler var ama geçiyor",depresyon,boundary
+"Son bir haftadır her şey çok ağır geliyor. Temizlik, düzen hiçbir şey yapamıyorum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Günde 12 saatten fazla uyuyorum ama hâlâ yorgunum. Bu döngüden çıkamıyorum. Kendime bakmak anlamsız geliyor.",depresyon,journal_template
+"Uzun süredir deadline'lar üst üste geldi, nefes alamıyorum",stres,dsm5_augmented
+"Temizlik, düzen hiçbir şey yapamıyorum ve kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim",depresyon,dsm5_combined
+"Geçmişte yaptığım hatalar kafamdan çıkmıyor, kendimi affedemiyorum çünkü geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum",depresyon,dsm5_combined
+"İşten soğudum, motivasyonum sıfır",stres,dsm5_base
+Yetişmeyecek diye koşturuyorum ama koşmak da yoruyor,stres,boundary
+Biraz huzursuzum ama geçici olduğunu biliyorum,normal,boundary
+"Küçük şeylere bile sevinebiliyorum, şükrediyorum",normal,dsm5_base
+"Bir gün her şeyi yapabileceğimi hissediyorum, ertesi gün yaprak gibi",bipolar,dsm5_base
+Son zamanlarda i̇nsanların önünde konuşmak beni çok korkutuyor,anksiyete,dsm5_augmented
+Yeni insanlarla tanışmak biraz zor ama yapabiliyorum,normal,boundary
+Stres beni fiziksel olarak da çok etkiliyor,anksiyete,dsm5_base
+"Bugün hem iyi hem yorucu şeyler oldu. Sabah toplantı gergin geçti ama öğleden sonra düzeldi. Akşam spor yaptım, iyi geldi. İdare eder bir gündü.",normal,long_complex
+"Bugün yine o karanlık bulut üzerimde. Uyku düzenim tamamen bozuldu, gece gündüz karıştı. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Her şeyi ağır çekimde yapıyorum, enerjim yok. Kimseyle konuşmak istemiyorum. Kabuslar görüyorum, uyumaktan korkuyorum.",depresyon,journal_template
+"Vücudum uyuşuyor, his kaybı yaşıyorum",anksiyete,dsm5_base
+"Son bir haftadır günlük işlerimi yaptım, akşam dinlendim",normal,dsm5_augmented
+"Kaygı beni çok yoruyor, enerjim tükeniyor",anksiyete,dsm5_base
+"Son birkaç gündür belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum",anksiyete,dsm5_augmented
+Bir felaket olacakmış gibi hissediyorum hatta tanımadığım insanlarla konuşmak panik yapıyor,anksiyete,dsm5_combined
+"İş yükü altında eziliyorum. Çok fazla sorumluluk var, altından kalkamıyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Zamanım hiç yetmiyor, sürekli gecikiyorum. Bu tempoda devam edemeyeceğim. Stres yüzünden kilo aldım.",stres,journal_template
+"Tempo çok yüksek, bazen kaçmak istiyorum",stres,boundary
+"Göğsümde sıkışma var, kalp krizi geçiriyorum sandım ama stres beni fiziksel olarak da çok etkiliyor",anksiyete,dsm5_combined
+"Bir aydır her gün yeni görevler ekleniyor, bunalıyorum",stres,dsm5_augmented
+"Hafızam çok zayıfladı, her şeyi unutuyorum fakat sabah yataktan kalkmak için saatlerce mücadele ediyorum",depresyon,dsm5_combined
+"Stres altında düzgün düşünemiyorum ayrıca her şeyi aynı anda yapmaya çalışıyorum, karmaşa",stres,dsm5_combined
+"Çok çabuk sinirleniyorum, tahammülüm kalmadı hatta sürekli gergin olmaktan bitkin düşüyorum",anksiyete,dsm5_combined
+"Beklentiler çok yüksek, karşılayamazsam diye endişeleniyorum",anksiyete,boundary
+"Günlük işlerimi yaptım, akşam dinlendim",normal,dsm5_base
+"Deadline'lar üst üste geldi, nefes alamıyorum üstelik zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_combined
+"Aynı anda hem çok enerjik hem çok mutsuzum çünkü para harcama kontrolsüz, alışveriş yapma dürtüsü çok yoğun",bipolar,dsm5_combined
+"Günlerdir duş almadım, umurumda değil",depresyon,dsm5_base
+"Bugün kendime zaman ayırdım, çok iyi geldi",normal,dsm5_base
+Nadiren biraz daha iyi hissediyorum ama geçici,depresyon,boundary
+"Sosyal ortamlarda kendimi çok garip hissediyorum oysa belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum",anksiyete,dsm5_combined
+"Kafam başka yerde, burada değilim sanki",anksiyete,dsm5_base
+"Son birkaç gün çok gariptim. Çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Fikirlerim çok hızlı geliyor, yetişemiyorum. Bu iniş çıkışlar beni bitiriyor. Son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok.",bipolar,journal_template
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Tanımadığım insanlarla konuşmak panik yapıyor. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Topluluk içinde yargılanacağımdan çok korkuyorum.",anksiyete,journal_template
+"İş yükü altında eziliyorum. Fiziksel ve mental olarak bitkin düştüm. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Çok fazla sorumluluk var, altından kalkamıyorum. Bu tempoda devam edemeyeceğim. Stres yüzünden kilo aldım.",stres,journal_template
+"Günlerdir kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim",bipolar,dsm5_augmented
+"İçimde bir sıkıntı var, rahat edemiyorum",anksiyete,dsm5_base
+"Deadline var ama odaklanamıyorum, kafamda hep kötü senaryolar",anksiyete,boundary
+"Kimseyle konuşmak istemiyorum, yalnız kalmak istiyorum ve bu durumdan hiç çıkamayacakmışım gibi hissediyorum",depresyon,dsm5_combined
+"Geçen haftadan beri teslim tarihleri yetişmiyor, panik içindeyim",stres,dsm5_augmented
+"Son birkaç gündür verimim düştü, yetiştiremiyorum, stres artıyor",stres,dsm5_augmented
+"Son bir haftadır her şey çok ağır geliyor. Başkalarına yük olduğumu düşünüyorum, olmasam daha iyi. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Uyku düzenim tamamen bozuldu, gece gündüz karıştı. Bu döngüden çıkamıyorum. Sürekli bir yorgunluk hissi var, dinlensem de geçmiyor.",depresyon,journal_template
+"Bugün yine o karanlık bulut üzerimde. Başkalarına yük olduğumu düşünüyorum, olmasam daha iyi. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Yarınlar için hiçbir planım yok, anlamsız geliyor. Kimseyle konuşmak istemiyorum. Kimseyle konuşmak istemiyorum, yalnız kalmak istiyorum.",depresyon,journal_template
+"Haftalardır hobilerimi tamamen bıraktım, artık ilgimi çekmiyor",depresyon,dsm5_augmented
+Düşünceler yüzünden uyuyamıyorum fakat huzursuzluktan uyuyamıyorum,anksiyete,dsm5_combined
+"Erken yattım, sabah dinlenmiş uyandım",normal,dsm5_base
+"Manik dönemden sonra çöküş çok ağır oluyor fakat kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim",bipolar,dsm5_combined
+"Bugün güzel bir gün geçirdim. Egzersiz yaptım, kendimi enerjik hissediyorum. İşte verimli oldum, akşam arkadaşlarla buluştuk. Bugün kendime zaman ayırdım, çok iyi geldi. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Arkadaşlarımla güzel vakit geçirdim, keyfim yerinde.",normal,journal_template
+Uzun süredir evden çıkmak için kendimi zorluyorum ama yapamıyorum,depresyon,dsm5_augmented
+"Son bir haftadır her şey çok ağır geliyor. Okuduğumu anlayamıyorum, zihnim sürekli dağılıyor. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Evden çıkmak için kendimi zorluyorum ama yapamıyorum. Bu döngüden çıkamıyorum. Geçmişte yaptığım hatalar kafamdan çıkmıyor, kendimi affedemiyorum.",depresyon,journal_template
+Son birkaç gündür yorucu bir hafta oldu ama dinlenince düzeliyor,normal,dsm5_augmented
+"Göğsümde sıkışma var, kalp krizi geçiriyorum sandım",anksiyete,dsm5_base
+"Ailemle bile görüşmek istemiyorum, onları da üzüyorum, kendime bakmak anlamsız geliyor",depresyon,dsm5_combined
+"Sabrım tükendi, en küçük şeyde patlıyorum oysa i̇ş yükü altında eziliyorum, başa çıkamıyorum",stres,dsm5_combined
+"Uzun süredir en küçük şeyde patlıyorum, kendimi kontrol edemiyorum",anksiyete,dsm5_augmented
+"Arkadaşlarımla görüşmek bile istemiyorum, eskisi gibi keyif almıyorum",depresyon,dsm5_base
+"Her şey gri görünüyor, içimde sürekli bir ağırlık var",depresyon,dsm5_base
+Uzun süredir basit kararlar bile vermekte zorlanıyorum,depresyon,dsm5_augmented
+"Uzun süredir her şey benim hatam gibi geliyor, sürekli kendimi suçluyorum",depresyon,dsm5_augmented
+"Son dönemde hayatın iniş çıkışları normal, başa çıkabiliyorum",normal,dsm5_augmented
+"Bazen kendimi sakinleştiriyorum, her şey iyi olacak diyorum. Bazen panik yapıyorum, ya olmazsa diye. Bu iki hal arasında gidip geliyorum. Kaygı hep bir yerde bekliyor.",anksiyete,long_complex
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Düşünceler yüzünden uyuyamıyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Gece kaygıyla uyanıyorum, ter içindeyim. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Aniden çok yoğun bir korku sardı beni, sebepsiz.",anksiyete,journal_template
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Sürekli bir şeylere yetişmeye çalışıyorum. Evde de rahat edemiyorum, kafam sürekli işte. Stres yüzünden ailemle kavga ediyorum. Ne zaman biter bu. Geceleri uyuyamıyorum, işler kafamdan çıkmıyor.",stres,journal_template
+"Son birkaç gün çok gariptim. Uykusuzum ama yorgunum, enerjik ama umutsuzum. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Duygularım bir roller coaster gibi, kontrol edemiyorum. Bu iniş çıkışlar beni bitiriyor. Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum.",bipolar,journal_template
+"Haftalardır çok enerjiktim, şimdi yerden kalkamıyorum bunun yanında dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım",bipolar,dsm5_combined
+"Vücudum sürekli gergin, gevşeyemiyorum",anksiyete,dsm5_base
+"İş yükü altında eziliyorum. Yaptığım işin anlamını sorgulamaya başladım. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Stres yüzünden kilo aldım. Bu tempoda devam edemeyeceğim. Deadline'lar üst üste geldi, nefes alamıyorum.",stres,journal_template
+"Sabah kalktığımda hemen yarınki iş aklıma geldi. Gün boyu düşündüm, planladım, endişelendim. Akşam oldu, bir şey yapmamıştım, sadece düşünmüştüm. Hem işi yapmadığım için hem yarın için kaygılıyım.",anksiyete,long_complex
+"Son bir haftadır her şey çok ağır geliyor. İşe odaklanamıyorum, verimim çok düştü. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Dış görünüşüm umurumda değil artık. Bu döngüden çıkamıyorum. Evden çıkmak için kendimi zorluyorum ama yapamıyorum.",depresyon,journal_template
+"Bazen kendime diyorum hayat güzel, değer ver. Ama hemen ardından karanlık düşünceler geliyor. Mantık bir şey söylüyor, duygular başka. Bu çatışma çok yorucu.",depresyon,long_complex
+"İş yükü altında eziliyorum. Performans beklentileri çok yüksek, yetemiyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. İşte sürekli bir koşuşturma, duramıyorum. Bu tempoda devam edemeyeceğim. Fiziksel ve mental olarak bitkin düştüm.",stres,journal_template
+Biraz stresli bir dönem ama idare edebiliyorum,normal,dsm5_base
+"Son bir haftadır hiçbir şeyi başaramıyorum, tam bir başarısızım",depresyon,dsm5_augmented
+"Bugün güzel bir gün geçirdim. Bugün kendime zaman ayırdım, çok iyi geldi. İşte verimli oldum, akşam arkadaşlarla buluştuk. Rutin işlerimi hallettim, her şey standart. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi.",normal,journal_template
+Bu akşam bu durumdan hiç çıkamayacakmışım gibi hissediyorum,depresyon,dsm5_augmented
+"Küçük şeylere bile sevinebiliyorum, şükrediyorum ve dengeli ve sakin hissediyorum kendimi",normal,dsm5_combined
+"Bu akşam geceleri uyuyamıyorum, işler kafamdan çıkmıyor",stres,dsm5_augmented
+Bugün en basit işler bile beni çok yoruyor,depresyon,dsm5_augmented
+"İş yükü altında eziliyorum, başa çıkamıyorum bunun yanında yaptığım işin anlamını sorgulamaya başladım",stres,dsm5_combined
+"Son bir haftadır zamanım hiç yetmiyor, sürekli gecikiyorum",stres,dsm5_augmented
+"Aniden kalbim çok hızlı çarpmaya başladı, ölüyorum sandım",anksiyete,dsm5_base
+"Geçen haftadan beri göğsümde sıkışma var, kalp krizi geçiriyorum sandım",anksiyete,dsm5_augmented
+"Son bir haftadır her şey çok ağır geliyor. Düşüncelerimi toparlayamıyorum, konsantre olamıyorum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Eskiden sevdiğim hiçbir şey artık bana zevk vermiyor. Bu döngüden çıkamıyorum. Sürekli bir yorgunluk hissi var, dinlensem de geçmiyor.",depresyon,journal_template
+"Uzun süredir rutin işlerimi hallettim, her şey standart",normal,dsm5_augmented
+"Düşüncelerimi toparlayamıyorum, konsantre olamıyorum ve okuduğumu anlayamıyorum, zihnim sürekli dağılıyor",depresyon,dsm5_combined
+Düşünceler yüzünden uyuyamıyorum,anksiyete,dsm5_base
+Yüksek enerji dönemleri var ama çoğunlukla çöküntü,bipolar,boundary
+"Kaygılarım kontrolden çıktı, başa çıkamıyorum",anksiyete,dsm5_base
+Bir felaket olacakmış gibi hissediyorum,anksiyete,dsm5_base
+"Normal bir gündü, şikayet yok. Bazen kaygılanıyorum ama kontrol altında. Sabah spor yaptım, gün boyu enerjik hissettim. Bazı günler zor oluyor ama genel olarak iyiyim. Akşam kitap okuyorum, huzurluyum. Meditasyon yaptım, zihnim çok rahatladı.",normal,journal_template
+Çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum,bipolar,dsm5_base
+Yaptığım işin anlamını sorgulamaya başladım hatta stres altında düzgün düşünemiyorum,stres,dsm5_combined
+"Stres baş ağrısı çok şiddetli, ilaç bile kesmiyor. her gün yeni görevler ekleniyor, bunalıyorum",stres,dsm5_combined
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Çok çabuk sinirleniyorum, tahammülüm kalmadı. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Ne kadar uğraşsam da sakinleşemiyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Aniden kalbim çok hızlı çarpmaya başladı, ölüyorum sandım.",anksiyete,journal_template
+"Her şey çok fazla geliyor, bunalıyorum hatta her şeyi aynı anda yapmaya çalışıyorum, karmaşa",stres,dsm5_combined
+"Son bir haftadır her şey çok ağır geliyor. Telefonlara cevap vermiyorum, mesajları okumuyorum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Başkalarına yük olduğumu düşünüyorum, olmasam daha iyi. Bu döngüden çıkamıyorum. Bugün içimde derin bir hüzün var, hiçbir şey bu karanlığı dağıtamıyor.",depresyon,journal_template
+"Stres altında düzgün düşünemiyorum ve teslim tarihleri yetişmiyor, panik içindeyim",stres,dsm5_combined
+"Herkes bir şey istiyor, parçalanacağım",stres,dsm5_base
+Son günlerde boyundaki ağrı artıyor. Baş ağrısı her gün. Mide karıştı. Doktora gitmeliyim ama zaman yok. Stres biliyorum ama azaltacak zaman da yok.,stres,long_complex
+"Para harcama kontrolsüz, alışveriş yapma dürtüsü çok yoğun",bipolar,dsm5_base
+"İş yetişmeyecek diye sürekli düşünüyorum, içim rahat değil",anksiyete,boundary
+"Bir ay önce uçuyordum, şimdi en derin çukurdayım",bipolar,dsm5_base
+"Günlerdir kafam başka yerde, burada değilim sanki",anksiyete,dsm5_augmented
+Yaptığım işin anlamını sorgulamaya başladım,stres,dsm5_base
+"Son birkaç gün çok gariptim. Kafam çok hızlı çalışıyor ama içim karanlık. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Duygularım bir roller coaster gibi, kontrol edemiyorum. Bu iniş çıkışlar beni bitiriyor. Yükseldikten sonra düşüş her seferinde daha zor.",bipolar,journal_template
+"Son bir haftadır her şey çok ağır geliyor. Kendime bakmak anlamsız geliyor. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Hareket etmek bile çok zor geliyor, vücudum ağır. Bu döngüden çıkamıyorum. Yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin.",depresyon,journal_template
+Zirvedeyken durdurulamıyorum ama zirve kısa,bipolar,boundary
+"Sabah çok enerjikken akşam yıkılıyorum ayrıca uyku 3-4 saat yetiyor, enerjim bitmiyor",bipolar,dsm5_combined
+"Geçen haftadan beri kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim",depresyon,dsm5_augmented
+"Çenem kasılıyor, dişlerimi sıkıyorum",anksiyete,dsm5_base
+Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor ve topluluk içinde yargılanacağımdan çok korkuyorum,anksiyete,dsm5_combined
+"Bugün güzel bir gün geçirdim. Hayatın iniş çıkışları normal, başa çıkabiliyorum. İşte verimli oldum, akşam arkadaşlarla buluştuk. Erken yattım, sabah dinlenmiş uyandım. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Bazen kaygılanıyorum ama kontrol altında.",normal,journal_template
+Yorucu bir hafta oldu ama dinlenince düzeliyor üstelik dengeli ve sakin hissediyorum kendimi,normal,dsm5_combined
+"Her zamanki gibi bir gündü, şikayet yok",normal,dsm5_base
+Son birkaç gündür manik dönemden sonra çöküş çok ağır oluyor,bipolar,dsm5_augmented
+"İşler bitiyor bitecek derken yenisi, yoruldum",stres,boundary
+"Bir süredir çok fazla sorumluluk var, altından kalkamıyorum",stres,dsm5_augmented
+"İş yükü altında eziliyorum. Her gün yeni görevler ekleniyor, bunalıyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Zaman akıp gidiyor, hiçbir şey yapamıyorum. Bu tempoda devam edemeyeceğim. Teslim tarihleri yetişmiyor, panik içindeyim.",stres,journal_template
+"Bugün yine o karanlık bulut üzerimde. Her şey gri görünüyor, içimde sürekli bir ağırlık var. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Vücudum kurşun gibi ağır, kımıldamak istemiyorum. Kimseyle konuşmak istemiyorum. Uyku düzenim tamamen bozuldu, gece gündüz karıştı.",depresyon,journal_template
+"Günlerdir duş almadım, umurumda değil hatta yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin",depresyon,dsm5_combined
+Bir aydır sabah kalktığımda bile bitkin hissediyorum,depresyon,dsm5_augmented
+"Arkadaşlarımla güzel vakit geçirdim, keyfim yerinde",normal,dsm5_base
+"Dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım",bipolar,dsm5_base
+"Güne güzel başladım, motivasyonum yerinde",normal,dsm5_base
+"Son birkaç gündür i̇şten soğudum, motivasyonum sıfır",stres,dsm5_augmented
+"Bugün normal bir gündü, iniş çıkış olmadan geçti çünkü sakin bir gün geçti, özel bir durum olmadı",normal,dsm5_combined
+"Bugün verimli bir gün geçirdim, kendimle barışığım",normal,dsm5_base
+"Bugün güzel bir gün geçirdim. Bazen kaygılanıyorum ama kontrol altında. İşte verimli oldum, akşam arkadaşlarla buluştuk. İşler yolunda gidiyor, stabil hissediyorum. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Egzersiz yaptım, kendimi enerjik hissediyorum.",normal,journal_template
+"Bugün güzel bir gün geçirdim. Meditasyon yaptım, zihnim çok rahatladı. İşte verimli oldum, akşam arkadaşlarla buluştuk. Kitap okudum, kendimi geliştirdim. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi.",normal,journal_template
+"Bazen endişeleniyorum tabii, herkes eder. Ama abartmıyorum. Sorun olursa çözmeye çalışıyorum. Çözemediğim şeyler için kafayı yemiyorum. Hayat böyle.",normal,long_complex
+"Son dönemde bugün kendime zaman ayırdım, çok iyi geldi",normal,dsm5_augmented
+Bugün sürekli bir şeylerin kötü gideceği hissine kapılıyorum,anksiyete,dsm5_augmented
+"Doğada yürüyüş yaptım, kafam çok açıldı ayrıca arkadaşlarımla güzel vakit geçirdim, keyfim yerinde",normal,dsm5_combined
+"Her an kötü bir haber alacakmış gibi hissediyorum oysa vücudum sürekli gergin, gevşeyemiyorum",anksiyete,dsm5_combined
+"Hiçbir şeyi başaramıyorum, tam bir başarısızım. yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin",depresyon,dsm5_combined
+Geleceğe dair hiçbir umudum kalmadı ayrıca sabah kalktığımda bile bitkin hissediyorum,depresyon,dsm5_combined
+"Normal bir gündü, şikayet yok. Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi. Sabah spor yaptım, gün boyu enerjik hissettim. Günlük işlerimi yaptım, akşam dinlendim. Akşam kitap okuyorum, huzurluyum. Bugün verimli bir gün geçirdim, kendimle barışığım.",normal,journal_template
+"Patron sürekli istiyor, gerginim ama devam etmek zorundayım",stres,boundary
+"Son birkaç gündür bugün normal bir gündü, iniş çıkış olmadan geçti",normal,dsm5_augmented
+"Bugün yine o karanlık bulut üzerimde. Günlerdir duş almadım, umurumda değil. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Müzik dinlemek, film izlemek, hiçbir şey mutlu etmiyor. Kimseyle konuşmak istemiyorum. Kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim.",depresyon,journal_template
+"Geceleri uyuyamıyorum, işler kafamdan çıkmıyor",stres,dsm5_base
+"Haftalardır bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş",bipolar,dsm5_augmented
+"Genel olarak mutluyum, hayatımdan memnunum fakat zorluklar var ama üstesinden geliyorum",normal,dsm5_combined
+"Ellerim titriyor, terliyorum, çok kötü hissediyorum",anksiyete,dsm5_base
+Yarın toplantı var biraz heyecanlıyım ama hazırım,normal,boundary
+"Bugün güzel bir gün geçirdim. Günlük işlerimi yaptım, akşam dinlendim. İşte verimli oldum, akşam arkadaşlarla buluştuk. Dengeli ve sakin hissediyorum kendimi. Hayat bazen zorlaşıyor ama genel olarak iyiyim. İşler yolunda gidiyor, stabil hissediyorum.",normal,journal_template
+"İş yükü altında eziliyorum. Zamanım hiç yetmiyor, sürekli gecikiyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Bağışıklığım düştü, sürekli hastalanıyorum. Bu tempoda devam edemeyeceğim. Teslim tarihleri yetişmiyor, panik içindeyim.",stres,journal_template
+"Kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim oysa uykusuzum ama yorgunum, enerjik ama umutsuzum",bipolar,dsm5_combined
+"Bir süredir kafamda sürekli olumsuz senaryolar dönüyor, duramıyorum",anksiyete,dsm5_augmented
+"Eskiden sevdiğim hiçbir şey artık bana zevk vermiyor oysa sürekli bir yorgunluk hissi var, dinlensem de geçmiyor",depresyon,dsm5_combined
+"Sürekli bir yorgunluk hissi var, dinlensem de geçmiyor",depresyon,dsm5_base
+"Her şey gri görünüyor, içimde sürekli bir ağırlık var üstelik geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum",depresyon,dsm5_combined
+"Sabahları uyandığımda yoğun bir üzüntü hissediyorum, gün boyu devam ediyor",depresyon,dsm5_base
+"Sabah toplantı, öğlen deadline, akşam rapor. Yemek yemeyi unuttum. Gece yatamadım, işler kafamdan çıkmadı. Sabah yorgun uyandım, aynı döngü. Vücudum bağırıyor ama duramıyorum.",stres,long_complex
+"Aniden kalbim çok hızlı çarpmaya başladı, ölüyorum sandım fakat her an bayılacakmışım gibi hissediyorum",anksiyete,dsm5_combined
+"Bugün panik atak geçirdim sanırım. Tanımadığım insanlarla konuşmak panik yapıyor. Bir anda nefesim kesildi, kalbim çok hızlı attı. Gerginlikten çevremdekilere de kötü davranıyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Topluluk içinde yargılanacağımdan çok korkuyorum.",anksiyete,journal_template
+Bir süredir stres yüzünden kilo aldım,stres,dsm5_augmented
+"Aylardır böyleyim, bazen biraz iyi ama geçmiyor",depresyon,boundary
+Gerginlikten çevremdekilere de kötü davranıyorum,anksiyete,dsm5_base
+"Son birkaç gün çok gariptim. Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Sabah çok enerjikken akşam yıkılıyorum. Bu iniş çıkışlar beni bitiriyor. Bir ay önce uçuyordum, şimdi en derin çukurdayım.",bipolar,journal_template
+"Geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum çünkü vücudum kurşun gibi ağır, kımıldamak istemiyorum",depresyon,dsm5_combined
+Bugün sürekli gergin olmaktan bitkin düşüyorum,anksiyete,dsm5_augmented
+"Son bir haftadır aniden kalbim çok hızlı çarpmaya başladı, ölüyorum sandım",anksiyete,dsm5_augmented
+"Stres yüzünden ailemle kavga ediyorum ayrıca zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_combined
+Kaygı yüzünden hiçbir şeye odaklanamıyorum,anksiyete,dsm5_base
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Ne kadar uğraşsam da sakinleşemiyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Gece kaygıyla uyanıyorum, ter içindeyim. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Bir felaket olacakmış gibi hissediyorum.",anksiyete,journal_template
+"İyi günler sayılı, kötü günler bitmek bilmiyor",bipolar,boundary
+"Sabrım tükendi, en küçük şeyde patlıyorum",stres,dsm5_base
+"Belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum bunun yanında kaygılarım kontrolden çıktı, başa çıkamıyorum",anksiyete,dsm5_combined
+"Geçen hafta harikaydım, şimdi dipsiz çukurdayım, yoruyor",bipolar,boundary
+"Bugün gece kaygıyla uyanıyorum, ter içindeyim",anksiyete,dsm5_augmented
+"Kontrolü kaybediyorum, deliriyorum sanki",anksiyete,dsm5_base
+"En küçük şeyde patlıyorum, kendimi kontrol edemiyorum",anksiyete,dsm5_base
+"Bir süredir erken yattım, sabah dinlenmiş uyandım",normal,dsm5_augmented
+"Bugün kendimi gayet iyi hissediyorum, her şey yolunda",normal,dsm5_base
+"Para harcama kontrolsüz, alışveriş yapma dürtüsü çok yoğun ama fikirlerim çok hızlı geliyor, yetişemiyorum",bipolar,dsm5_combined
+Sürekli gergin olmaktan bitkin düşüyorum,anksiyete,dsm5_base
+"Son birkaç gündür egzersiz yaptım, kendimi enerjik hissediyorum",normal,dsm5_augmented
+"Düşüncelerim spirale giriyor, çıkamıyorum",anksiyete,dsm5_base
+Bu akşam bazen kaygılanıyorum ama kontrol altında,normal,dsm5_augmented
+"Günlerdir kaygı beni çok yoruyor, enerjim tükeniyor",anksiyete,dsm5_augmented
+"Nefes alamıyorum, boğuluyormuşum gibi hissediyorum",anksiyete,dsm5_base
+Bir aydır stres yüzünden ailemle kavga ediyorum,stres,dsm5_augmented
+Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor,anksiyete,dsm5_base
+Stres yüzünden ailemle kavga ediyorum,stres,dsm5_base
+"Kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim. kendimi durduramıyorum, sürekli bir şeyler yapmalıyım",bipolar,dsm5_combined
+Sabah kalktığımda bile bitkin hissediyorum,depresyon,dsm5_base
+"Meditasyon yaptım, zihnim çok rahatladı",normal,dsm5_base
+"Uyku 3-4 saat yetiyor, enerjim bitmiyor. i̇nişli çıkışlı bir hayat yaşıyorum, dengesizim",bipolar,dsm5_combined
+"Son dönemde i̇şler yolunda gidiyor, stabil hissediyorum",normal,dsm5_augmented
+"En basit işler bile beni çok yoruyor. düşüncelerimi toparlayamıyorum, konsantre olamıyorum",depresyon,dsm5_combined
+"Herkesin beni izlediğini, eleştirdiğini hissediyorum",anksiyete,dsm5_base
+"Verimim düştü, yetiştiremiyorum, stres artıyor",stres,dsm5_base
+Her an bayılacakmışım gibi hissediyorum,anksiyete,dsm5_base
+"Yarınlar için hiçbir planım yok, anlamsız geliyor, kendimi son derece mutsuz hissediyorum, bu his günlerdir geçmiyor",depresyon,dsm5_combined
+"Son birkaç gündür her şey acil, öncelik belirleyemiyorum",stres,dsm5_augmented
+"Hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi bunun yanında sakin bir gün geçti, özel bir durum olmadı",normal,dsm5_combined
+"Bugün yine o karanlık bulut üzerimde. Hayatımın düzeleceğine inanmıyorum artık. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Çok erken uyanıyorum ve bir daha uyuyamıyorum. Kimseyle konuşmak istemiyorum. Kendimi son derece mutsuz hissediyorum, bu his günlerdir geçmiyor.",depresyon,journal_template
+Yoğun hafta ama yönetilebilir,normal,boundary
+"Bu aralar yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin",depresyon,dsm5_augmented
+"Çenem kasılıyor, dişlerimi sıkıyorum fakat vücudum uyuşuyor, his kaybı yaşıyorum",anksiyete,dsm5_combined
+"Son birkaç gün çok gariptim. Ağlarken bile içimde bir huzursuzluk, durgunluk yok. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Aynı anda hem çok enerjik hem çok mutsuzum. Bu iniş çıkışlar beni bitiriyor. Bir ay önce uçuyordum, şimdi en derin çukurdayım.",bipolar,journal_template
+"Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum",anksiyete,dsm5_base
+"Patron sürekli baskı yapıyor, dayanamıyorum",stres,dsm5_base
+"Bu sabah evden çıkmıyorum günlerdir, dışarısı çok zor geliyor",depresyon,dsm5_augmented
+Yorucu bir hafta oldu ama dinlenince düzeliyor,normal,dsm5_base
+İnsanların önünde konuşmak beni çok korkutuyor ve sürekli bir şeylerin kötü gideceği hissine kapılıyorum,anksiyete,dsm5_combined
+"Bugün kendimi gayet iyi hissediyorum, her şey yolunda, bugün kendime zaman ayırdım, çok iyi geldi",normal,dsm5_combined
+"Son bir haftadır son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok",bipolar,dsm5_augmented
+"Bugün normal bir gündü, iniş çıkış olmadan geçti",normal,dsm5_base
+"Tanımadığım insanlarla konuşmak panik yapıyor, kaygılarım kontrolden çıktı, başa çıkamıyorum",anksiyete,dsm5_combined
+Biraz yorgunum ama normal yorgunluk,normal,boundary
+"Çok çabuk sinirleniyorum, tahammülüm kalmadı",anksiyete,dsm5_base
+"Performans beklentileri çok yüksek, yetemiyorum çünkü her şey acil, öncelik belirleyemiyorum",stres,dsm5_combined
+"Sürekli bir şeylerin kötü gideceği hissine kapılıyorum ayrıca ellerim titriyor, terliyorum, çok kötü hissediyorum",anksiyete,dsm5_combined
+"Yoğun iş temposu var, bazen nefes alamıyorum, sıkışıyorum",anksiyete,boundary
+"Dün gece çok az uyudum ama hiç yorgun değilim. Ruh halim çok hızlı değişiyor, kendim bile şaşırıyorum. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor. Ama geçen ay yerden kalkamıyordum. Kendimi durduramıyorum, sürekli bir şeyler yapmalıyım.",bipolar,journal_template
+Geleceğe dair hiçbir umudum kalmadı,depresyon,dsm5_base
+"Normal bir gündü, şikayet yok. İşler yolunda gidiyor, stabil hissediyorum. Sabah spor yaptım, gün boyu enerjik hissettim. Ailemle güzel bir yemek yedik, huzurluyum. Akşam kitap okuyorum, huzurluyum. Genel olarak mutluyum, hayatımdan memnunum.",normal,journal_template
+"Son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok ama i̇nişli çıkışlı bir hayat yaşıyorum, dengesizim",bipolar,dsm5_combined
+"Dün gece çok az uyudum ama hiç yorgun değilim. Kafam çok hızlı çalışıyor ama içim karanlık. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Kendimi çok özel ve güçlü hissediyorum, her şeyi başarabilirim. Ama geçen ay yerden kalkamıyordum. Son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok.",bipolar,journal_template
+"Düşüncelerimi toparlayamıyorum, konsantre olamıyorum",depresyon,dsm5_base
+"Günlerdir herkes bir şey istiyor, parçalanacağım",stres,dsm5_augmented
+Geçen haftadan beri kaygı yüzünden hiçbir şeye odaklanamıyorum,anksiyete,dsm5_augmented
+"İnsanlar beni anlamıyor. Bir gün konuşkansam ertesi sessizim. Bazen planlar yapıyorum, sonra iptal ediyorum. Tutarsızım diyorlar. Ama kontrol edemiyorum.",bipolar,long_complex
+"Günlerdir bugün verimli bir gün geçirdim, kendimle barışığım",normal,dsm5_augmented
+"Sürekli gergin olmaktan bitkin düşüyorum çünkü kaygılarım kontrolden çıktı, başa çıkamıyorum",anksiyete,dsm5_combined
+"Geçen hafta mail attım, cevap gelmedi. Her gün kontrol ediyorum, belki yanlış yazdım diye okuyorum. Muhtemelen önemli değil ama kafamdan çıkmıyor. Başka işlere odaklanamıyorum.",anksiyete,long_complex
+"Son zamanlarda her zamanki gibi bir gündü, şikayet yok",normal,dsm5_augmented
+"Yoğunluk had safhada, gerginlik boyun ağrısı yapıyor",stres,boundary
+"Enerjim tamamen tükendi, hiçbir şey yapamıyorum üstelik arkadaşlarımla görüşmek bile istemiyorum, eskisi gibi keyif almıyorum",depresyon,dsm5_combined
+"Bu akşam geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum",depresyon,dsm5_augmented
+Aynı anda hem çok enerjik hem çok mutsuzum,bipolar,dsm5_base
+"Stres altında düzgün düşünemiyorum ve zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_combined
+"Bu akşam uyku düzenim tamamen bozuldu, gece gündüz karıştı",depresyon,dsm5_augmented
+Sunum öncesi hafif gerginlik var ama normal,normal,boundary
+"Hep yorgunum, bazen enerji geliyor ama hemen bitiyor",depresyon,boundary
+"Fiziksel ve mental olarak bitkin düştüm ve çok fazla kahve içiyorum, yoksa ayakta duramıyorum",stres,dsm5_combined
+"Bugün yine o karanlık bulut üzerimde. Enerjim tamamen tükendi, hiçbir şey yapamıyorum. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. En basit işler bile beni çok yoruyor. Kimseyle konuşmak istemiyorum. Yemek yemeyi unutuyorum, iştahım yok zaten.",depresyon,journal_template
+Bazen endişeleniyorum ama sonra geçiyor,normal,boundary
+"Rutin işlerimi hallettim, her şey standart",normal,dsm5_base
+"Bugün nefes alamıyorum, boğuluyormuşum gibi hissediyorum",anksiyete,dsm5_augmented
+"Her gün yeni görevler ekleniyor, bunalıyorum bunun yanında yaptığım işin anlamını sorgulamaya başladım",stres,dsm5_combined
+"Hobilerimi tamamen bıraktım, artık ilgimi çekmiyor hatta i̇çimdeki bu boşluk hissi dayanılmaz boyutlara ulaştı",depresyon,dsm5_combined
+"Bugün yine o karanlık bulut üzerimde. Geleceğe dair hiçbir umudum kalmadı. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. En basit işler bile beni çok yoruyor. Kimseyle konuşmak istemiyorum. Bugün içimde derin bir hüzün var, hiçbir şey bu karanlığı dağıtamıyor.",depresyon,journal_template
+"Performans beklentileri çok yüksek, yetemiyorum",stres,dsm5_base
+"Bu aralar her şey çok fazla geliyor, bunalıyorum",stres,dsm5_augmented
+"Son bir haftadır her şey çok ağır geliyor. Kendime bakmak anlamsız geliyor. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. İşe odaklanamıyorum, verimim çok düştü. Bu döngüden çıkamıyorum. İnsanlardan kaçıyorum, sosyal ortamlardan uzak duruyorum.",depresyon,journal_template
+Fiziksel ve mental olarak bitkin düştüm,stres,dsm5_base
+"Bazen kaygılanıyorum ama kontrol altında ve normal tempoda bir gün, dengeli geçti",normal,dsm5_combined
+Evden çıkmak için kendimi zorluyorum ama yapamıyorum,depresyon,dsm5_base
+Stres altında düzgün düşünemiyorum,stres,dsm5_base
+"Zaman akıp gidiyor, hiçbir şey yapamıyorum üstelik stres yüzünden kilo aldım",stres,dsm5_combined
+İşler zor ama üstesinden geliyorum,normal,boundary
+"Zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_base
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Çok fazla kahve içiyorum, yoksa ayakta duramıyorum. Evde de rahat edemiyorum, kafam sürekli işte. Her gün yeni görevler ekleniyor, bunalıyorum. Ne zaman biter bu. Stres yüzünden kilo aldım.",stres,journal_template
+Yeni şey denemek biraz korkutuyor ama heyecan verici,normal,boundary
+"Sabrım tükendi, en küçük şeyde patlıyorum. performans beklentileri çok yüksek, yetemiyorum",stres,dsm5_combined
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Tanımadığım insanlarla konuşmak panik yapıyor. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Herkesin beni izlediğini, eleştirdiğini hissediyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. İçimde bir sıkıntı var, rahat edemiyorum.",anksiyete,journal_template
+"Son birkaç gün çok gariptim. Fikirlerim çok hızlı geliyor, yetişemiyorum. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Bir ay önce uçuyordum, şimdi en derin çukurdayım. Bu iniş çıkışlar beni bitiriyor. Uykusuzum ama yorgunum, enerjik ama umutsuzum.",bipolar,journal_template
+"Dün gece çok az uyudum ama hiç yorgun değilim. İnişli çıkışlı bir hayat yaşıyorum, dengesizim. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Birden çok projeye başladım, hepsini bitireceğim. Ama geçen ay yerden kalkamıyordum. Kafam çok hızlı çalışıyor ama içim karanlık.",bipolar,journal_template
+"Dün gece çok az uyudum ama hiç yorgun değilim. Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. O kadar iyi hissediyordum ki, bu düşüş daha da zor. Ama geçen ay yerden kalkamıyordum. İnişli çıkışlı bir hayat yaşıyorum, dengesizim.",bipolar,journal_template
+"Bugün yine o karanlık bulut üzerimde. İşe odaklanamıyorum, verimim çok düştü. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Düşüncelerimi toparlayamıyorum, konsantre olamıyorum. Kimseyle konuşmak istemiyorum. Geçmişte yaptığım hatalar kafamdan çıkmıyor, kendimi affedemiyorum.",depresyon,journal_template
+Tanımadığım ortamlar tedirgin ediyor ama alışıyorum,normal,boundary
+"Hafta başı biraz umutlanmıştım, belki düzelirim diye. Ama çarşamba yine aynı yerdeyim. İşe gidiyorum, eve geliyorum, hiçbir şey yapmıyorum. Hafta sonu ne yapacağımı bile bilmiyorum. Her şey boş geliyor.",depresyon,long_complex
+Sonuçları beklerken biraz gerginim ama sabırlıyım,normal,boundary
+"Genel olarak mutluyum, hayatımdan memnunum",normal,dsm5_base
+"Bu sabah vücudum kurşun gibi ağır, kımıldamak istemiyorum",depresyon,dsm5_augmented
+"Belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum",anksiyete,dsm5_base
+İçimdeki bu boşluk hissi dayanılmaz boyutlara ulaştı ve günde 12 saatten fazla uyuyorum ama hâlâ yorgunum,depresyon,dsm5_combined
+Son bir haftadır her an bayılacakmışım gibi hissediyorum,anksiyete,dsm5_augmented
+"İşte sürekli bir koşuşturma, duramıyorum",stres,dsm5_base
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Midem sürekli bulanıyor, yiyemiyorum. Evde de rahat edemiyorum, kafam sürekli işte. Yaptığım işin anlamını sorgulamaya başladım. Ne zaman biter bu. Kaslarım çok gergin, sırtım ağrıyor.",stres,journal_template
+"Birden çok projeye başladım, hepsini bitireceğim oysa ağlarken bile içimde bir huzursuzluk, durgunluk yok",bipolar,dsm5_combined
+"Arkadaşlarımla güzel vakit geçirdim, keyfim yerinde fakat sağlıklı beslendim, spor yaptım, kendime baktım",normal,dsm5_combined
+Bu akşam dengeli ve sakin hissediyorum kendimi,normal,dsm5_augmented
+"Çok fazla kahve içiyorum, yoksa ayakta duramıyorum",stres,dsm5_base
+"Normal bir gündü, şikayet yok. Doğada yürüyüş yaptım, kafam çok açıldı. Sabah spor yaptım, gün boyu enerjik hissettim. Günlük işlerimi yaptım, akşam dinlendim. Akşam kitap okuyorum, huzurluyum. Rutin işlerimi hallettim, her şey standart.",normal,journal_template
+"Günlerdir uykusuzum ama yorgunum, enerjik ama umutsuzum",bipolar,dsm5_augmented
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Patron sürekli baskı yapıyor, dayanamıyorum. Evde de rahat edemiyorum, kafam sürekli işte. Her şeyi aynı anda yapmaya çalışıyorum, karmaşa. Ne zaman biter bu. Zamanım hiç yetmiyor, sürekli gecikiyorum.",stres,journal_template
+"Son bir haftadır her şey çok ağır geliyor. Her şey benim hatam gibi geliyor, sürekli kendimi suçluyorum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Geleceğe dair hiçbir umudum kalmadı. Bu döngüden çıkamıyorum. Vücudum kurşun gibi ağır, kımıldamak istemiyorum.",depresyon,journal_template
+"Çok fazla sorumluluk var, altından kalkamıyorum",stres,dsm5_base
+"Modum değişken, ama genelde kötü tarafa kayıyor",bipolar,boundary
+Geçen haftadan beri topluluk içinde yargılanacağımdan çok korkuyorum,anksiyete,dsm5_augmented
+"Çok fazla sorumluluk var, altından kalkamıyorum. her şey acil, öncelik belirleyemiyorum",stres,dsm5_combined
+"Geçen ay inanılmazdı. Gece 3-4 saat uyuyordum, gündüz süper enerjiktim. Üç projeye başladım. Şimdi projeler yarım, yataktan çıkamıyorum. O enerji nereye gitti bilmiyorum.",bipolar,long_complex
+"Göğsümde sıkışma var, kalp krizi geçiriyorum sandım ama i̇nsanların önünde konuşmak beni çok korkutuyor",anksiyete,dsm5_combined
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Her an bayılacakmışım gibi hissediyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Ellerim titriyor, terliyorum, çok kötü hissediyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Belirsizlik beni çok kaygılandırıyor, her şeyi kontrol etmek istiyorum.",anksiyete,journal_template
+"Bu sabah i̇nişli çıkışlı bir hayat yaşıyorum, dengesizim",bipolar,dsm5_augmented
+"Bugün yine o karanlık bulut üzerimde. Sabahları uyandığımda yoğun bir üzüntü hissediyorum, gün boyu devam ediyor. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Geçmişte yaptığım hatalar kafamdan çıkmıyor, kendimi affedemiyorum. Kimseyle konuşmak istemiyorum. Günlerdir duş almadım, umurumda değil.",depresyon,journal_template
+Hayatımın düzeleceğine inanmıyorum artık fakat bu durumdan hiç çıkamayacakmışım gibi hissediyorum,depresyon,dsm5_combined
+"Son birkaç gündür bağışıklığım düştü, sürekli hastalanıyorum",stres,dsm5_augmented
+"Egzersiz yaptım, kendimi enerjik hissediyorum ayrıca hayatın iniş çıkışları normal, başa çıkabiliyorum",normal,dsm5_combined
+"Son bir haftadır her şey çok ağır geliyor. Telefonlara cevap vermiyorum, mesajları okumuyorum. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Günlerdir duş almadım, umurumda değil. Bu döngüden çıkamıyorum. Hobilerimi tamamen bıraktım, artık ilgimi çekmiyor.",depresyon,journal_template
+"Yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin",depresyon,dsm5_base
+"Günlerdir yerinde duramıyorum, sürekli bir tedirginlik var",anksiyete,dsm5_augmented
+"Bir aydır kaygılarım kontrolden çıktı, başa çıkamıyorum",anksiyete,dsm5_augmented
+"Bugün yine o karanlık bulut üzerimde. Hayatımın düzeleceğine inanmıyorum artık. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Kimseyle konuşmak istemiyorum, yalnız kalmak istiyorum. Kimseyle konuşmak istemiyorum. Geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum.",depresyon,journal_template
+"Meditasyon yaptım, zihnim çok rahatladı ama biraz stresli bir dönem ama idare edebiliyorum",normal,dsm5_combined
+Basit kararlar bile vermekte zorlanıyorum,depresyon,dsm5_base
+"Sorumluluklar artıyor, başaramazsam ne olacak diye düşünüyorum",anksiyete,boundary
+"Son birkaç gündür oturamıyorum, sürekli hareket etmem gerekiyor",anksiyete,dsm5_augmented
+"Sürekli bir yorgunluk hissi var, dinlensem de geçmiyor ayrıca i̇şe odaklanamıyorum, verimim çok düştü",depresyon,dsm5_combined
+"Dün gece çok az uyudum ama hiç yorgun değilim. Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok. Ama geçen ay yerden kalkamıyordum. Haftalardır çok enerjiktim, şimdi yerden kalkamıyorum.",bipolar,journal_template
+"Haftalardır çok enerjiktim, şimdi yerden kalkamıyorum",bipolar,dsm5_base
+"Günlerdir bugün içimde derin bir hüzün var, hiçbir şey bu karanlığı dağıtamıyor",depresyon,dsm5_augmented
+"Bazen eski halimi hatırlıyorum, o bile umutsuzluk veriyor",depresyon,boundary
+"Bugün ailemle bile görüşmek istemiyorum, onları da üzüyorum",depresyon,dsm5_augmented
+"Başkalarına yük olduğumu düşünüyorum, olmasam daha iyi",depresyon,dsm5_base
+Bugün günde 12 saatten fazla uyuyorum ama hâlâ yorgunum,depresyon,dsm5_augmented
+Çok erken uyanıyorum ve bir daha uyuyamıyorum,depresyon,dsm5_base
+"Doğada yürüyüş yaptım, kafam çok açıldı ayrıca ne çok mutlu ne çok üzgün, ortada bir yerdeyim",normal,dsm5_combined
+"Her sabah kalkmak işkence, gitmek istemiyorum çünkü stres baş ağrısı çok şiddetli, ilaç bile kesmiyor",stres,dsm5_combined
+Bu akşam gerginlikten çevremdekilere de kötü davranıyorum,anksiyete,dsm5_augmented
+"İş yükü altında eziliyorum. Bağışıklığım düştü, sürekli hastalanıyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Her sabah kalkmak işkence, gitmek istemiyorum. Bu tempoda devam edemeyeceğim. İş yükü altında eziliyorum, başa çıkamıyorum.",stres,journal_template
+Küçük sıkıntılar var ama büyütmüyorum,normal,boundary
+"Ruh halim çok hızlı değişiyor, kendim bile şaşırıyorum",bipolar,dsm5_base
+"Evden çıkmak için kendimi zorluyorum ama yapamıyorum çünkü uyku düzenim tamamen bozuldu, gece gündüz karıştı",depresyon,dsm5_combined
+"Oturamıyorum, sürekli hareket etmem gerekiyor",anksiyete,dsm5_base
+"Haftalardır düşüncelerim spirale giriyor, çıkamıyorum",anksiyete,dsm5_augmented
+"Sakin bir gün geçti, özel bir durum olmadı",normal,dsm5_base
+"Normal bir gündü, şikayet yok. Her zamanki gibi bir gündü, şikayet yok. Sabah spor yaptım, gün boyu enerjik hissettim. Dengeli ve sakin hissediyorum kendimi. Akşam kitap okuyorum, huzurluyum. Bazı günler zor oluyor ama genel olarak iyiyim.",normal,journal_template
+"Her şeyi aynı anda yapmaya çalışıyorum, karmaşa",stres,dsm5_base
+"Bugün panik atak geçirdim sanırım. Ellerim titriyor, terliyorum, çok kötü hissediyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Sürekli gergin olmaktan bitkin düşüyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Topluluk içinde yargılanacağımdan çok korkuyorum.",anksiyete,journal_template
+"Bu sabah her sabah kalkmak işkence, gitmek istemiyorum",stres,dsm5_augmented
+"Arkadaşlarımla görüşmek bile istemiyorum, eskisi gibi keyif almıyorum ve geleceğe dair hiçbir umudum kalmadı",depresyon,dsm5_combined
+Her şeyi zamanında yapmam lazım ama yapamam diye korkuyorum,anksiyete,boundary
+"Günlük işlerimi yaptım, akşam dinlendim hatta hobilerimle ilgilenmeye zaman bulabildim, çok iyi geldi",normal,dsm5_combined
+"Bir süredir patron sürekli baskı yapıyor, dayanamıyorum",stres,dsm5_augmented
+"Aynı anda hem çok enerjik hem çok mutsuzum bunun yanında dün dünyaların en mutlu insanıydım, bugün dipsiz bir çukurdayım",bipolar,dsm5_combined
+"Normal bir gündü, şikayet yok. Bazı günler zor oluyor ama genel olarak iyiyim. Sabah spor yaptım, gün boyu enerjik hissettim. Ne çok mutlu ne çok üzgün, ortada bir yerdeyim. Akşam kitap okuyorum, huzurluyum. Küçük şeylere bile sevinebiliyorum, şükrediyorum.",normal,journal_template
+"Zaman baskısı fazla, geceleri uyuyamıyorum düşünmekten",stres,boundary
+"Dün gece çok az uyudum ama hiç yorgun değilim. Manik dönemden sonra çöküş çok ağır oluyor. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Duygularım bir roller coaster gibi, kontrol edemiyorum. Ama geçen ay yerden kalkamıyordum. Fikirlerim çok hızlı geliyor, yetişemiyorum.",bipolar,journal_template
+"Baskı altındayım, bazen kontrolü kaybedeceğim gibi",stres,boundary
+"Bugün panik atak geçirdim sanırım. Bir felaket olacakmış gibi hissediyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Her an kötü bir haber alacakmış gibi hissediyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Çok çabuk sinirleniyorum, tahammülüm kalmadı.",anksiyete,journal_template
+"Sürekli ağırlık var, bazen hafifliyor ama hep geri geliyor",depresyon,boundary
+"Bu akşam i̇ş yükü altında eziliyorum, başa çıkamıyorum",stres,dsm5_augmented
+"Bir süredir riskli davranışlar sergiliyorum, sonuçları düşünmüyorum",bipolar,dsm5_augmented
+Belirsizlik biraz rahatsız ediyor ama idare ediyorum,normal,boundary
+Bu akşam biraz stresli bir dönem ama idare edebiliyorum,normal,dsm5_augmented
+"Normal bir gündü, şikayet yok. Bugün verimli bir gün geçirdim, kendimle barışığım. Sabah spor yaptım, gün boyu enerjik hissettim. Her zamanki gibi bir gündü, şikayet yok. Akşam kitap okuyorum, huzurluyum. Meditasyon yaptım, zihnim çok rahatladı.",normal,journal_template
+"Haftalardır çok enerjiktim, şimdi yerden kalkamıyorum üstelik çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor",bipolar,dsm5_combined
+Son bir haftadır sabah yataktan kalkmak için saatlerce mücadele ediyorum,depresyon,dsm5_augmented
+"Uyku 3-4 saat yetiyor, enerjim bitmiyor",bipolar,dsm5_base
+"Son birkaç gündür birden çok projeye başladım, hepsini bitireceğim",bipolar,dsm5_augmented
+"Son bir haftadır performans beklentileri çok yüksek, yetemiyorum",stres,dsm5_augmented
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Sürekli bir şeylere yetişmeye çalışıyorum. Evde de rahat edemiyorum, kafam sürekli işte. Zamanım hiç yetmiyor, sürekli gecikiyorum. Ne zaman biter bu. İşten soğudum, motivasyonum sıfır.",stres,journal_template
+"Ailemle bile görüşmek istemiyorum, onları da üzüyorum ve geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum",depresyon,dsm5_combined
+Uzun süredir stres altında düzgün düşünemiyorum,stres,dsm5_augmented
+"Vücudum sürekli gergin, gevşeyemiyorum. düşüncelerim spirale giriyor, çıkamıyorum",anksiyete,dsm5_combined
+"Enerjim tamamen tükendi, hiçbir şey yapamıyorum",depresyon,dsm5_base
+"Telefonlara cevap vermiyorum, mesajları okumuyorum",depresyon,dsm5_base
+"Hobilerimi tamamen bıraktım, artık ilgimi çekmiyor",depresyon,dsm5_base
+"Çok fazla sorumluluk var, bazen kalbim sıkışıyor",stres,boundary
+"Son birkaç gün çok gariptim. Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Manik dönemden sonra çöküş çok ağır oluyor. Bu iniş çıkışlar beni bitiriyor. Kendimi durduramıyorum, sürekli bir şeyler yapmalıyım.",bipolar,journal_template
+"İş yükü altında eziliyorum. Tamamen tükendim, devam edemiyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Geceleri uyuyamıyorum, işler kafamdan çıkmıyor. Bu tempoda devam edemeyeceğim. Sabrım tükendi, en küçük şeyde patlıyorum.",stres,journal_template
+"Bugün panik atak geçirdim sanırım. Omuzlarım ve boynum çok gergin, ağrıyor. Bir anda nefesim kesildi, kalbim çok hızlı attı. Herkesin beni izlediğini, eleştirdiğini hissediyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum.",anksiyete,journal_template
+"Bugün panik atak geçirdim sanırım. İçimde bir sıkıntı var, rahat edemiyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Ellerim titriyor, terliyorum, çok kötü hissediyorum.",anksiyete,journal_template
+"Bugün güzel bir gün geçirdim. Kitap okudum, kendimi geliştirdim. İşte verimli oldum, akşam arkadaşlarla buluştuk. Normal tempoda bir gün, dengeli geçti. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Zorluklar var ama üstesinden geliyorum.",normal,journal_template
+"Kafamda sürekli olumsuz senaryolar dönüyor, duramıyorum",anksiyete,dsm5_base
+"Bazen süper güçler var gibi, sonra her şey yeniyor",bipolar,boundary
+"Bugün yine o karanlık bulut üzerimde. Geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Hayatımın düzeleceğine inanmıyorum artık. Kimseyle konuşmak istemiyorum. Vücudum kurşun gibi ağır, kımıldamak istemiyorum.",depresyon,journal_template
+"Her şey acil, öncelik belirleyemiyorum çünkü herkes bir şey istiyor, parçalanacağım",stres,dsm5_combined
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Her sabah kalkmak işkence, gitmek istemiyorum. Evde de rahat edemiyorum, kafam sürekli işte. Deadline'lar üst üste geldi, nefes alamıyorum. Ne zaman biter bu. Bağışıklığım düştü, sürekli hastalanıyorum.",stres,journal_template
+"Son birkaç gündür çenem kasılıyor, dişlerimi sıkıyorum",anksiyete,dsm5_augmented
+Pazartesi liste uzundu. Salı daha da uzadı. Çarşamba kontrol edemiyordum. Cuma hala bitiremediğim işler var. Hafta sonu da çalışmam gerekecek. Bu tempo sürdürülebilir değil.,stres,long_complex
+"Karanlık günler çok, aydınlık günler sayılı ve soluk",depresyon,boundary
+"Çok şey yetişecek, kafam karışık, odaklanamıyorum",stres,boundary
+"Hafızam çok zayıfladı, her şeyi unutuyorum",depresyon,dsm5_base
+İnsanların önünde konuşmak beni çok korkutuyor,anksiyete,dsm5_base
+"İş yükü altında eziliyorum. Verimim düştü, yetiştiremiyorum, stres artıyor. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Her şeyi aynı anda yapmaya çalışıyorum, karmaşa. Bu tempoda devam edemeyeceğim. Her şey acil, öncelik belirleyemiyorum.",stres,journal_template
+"Bugün yine o karanlık bulut üzerimde. Kendimi son derece mutsuz hissediyorum, bu his günlerdir geçmiyor. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Evden çıkmak için kendimi zorluyorum ama yapamıyorum. Kimseyle konuşmak istemiyorum. Günlerdir duş almadım, umurumda değil.",depresyon,journal_template
+"Topluluk içinde yargılanacağımdan çok korkuyorum çünkü i̇çimde bir sıkıntı var, rahat edemiyorum",anksiyete,dsm5_combined
+"Normal bir gündü, şikayet yok. Genel olarak mutluyum, hayatımdan memnunum. Sabah spor yaptım, gün boyu enerjik hissettim. İşler yolunda gidiyor, stabil hissediyorum. Akşam kitap okuyorum, huzurluyum. Bugün kendimi gayet iyi hissediyorum, her şey yolunda.",normal,journal_template
+"Bugün vücudum uyuşuyor, his kaybı yaşıyorum",anksiyete,dsm5_augmented
+"Kendimi durduramıyorum, sürekli bir şeyler yapmalıyım",bipolar,dsm5_base
+"Oturup kalkmak bile yoruyor beni, her şey benim hatam gibi geliyor, sürekli kendimi suçluyorum",depresyon,dsm5_combined
+"Modum saatler içinde bile değişebiliyor çünkü çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor",bipolar,dsm5_combined
+İleride güzel günler göreceğimi düşünemiyorum,depresyon,dsm5_base
+"Fiziksel ve mental olarak bitkin düştüm ve teslim tarihleri yetişmiyor, panik içindeyim",stres,dsm5_combined
+"Hayatın iniş çıkışları normal, başa çıkabiliyorum",normal,dsm5_base
+"Geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum, nefes alamıyorum, boğuluyormuşum gibi hissediyorum",anksiyete,dsm5_combined
+"Bir gün dünyaları fethederim, ertesi gün ölmek istiyorum",bipolar,boundary
+Modum saatler içinde bile değişebiliyor,bipolar,dsm5_base
+"İş yükü altında eziliyorum. Yaptığım işin anlamını sorgulamaya başladım. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Çok fazla kahve içiyorum, yoksa ayakta duramıyorum. Bu tempoda devam edemeyeceğim. Fiziksel ve mental olarak bitkin düştüm.",stres,journal_template
+"Duygularım bir roller coaster gibi, kontrol edemiyorum fakat birden çok projeye başladım, hepsini bitireceğim",bipolar,dsm5_combined
+"İnsanlardan kaçıyorum, sosyal ortamlardan uzak duruyorum",depresyon,dsm5_base
+Oturup kalkmak bile yoruyor beni,depresyon,dsm5_base
+Kafam çok hızlı çalışıyor ama içim karanlık,bipolar,dsm5_base
+"Proje bitmedi, ya beğenmezlerse diye düşünmekten uyuyamıyorum",anksiyete,boundary
+Bu aralar kafam çok hızlı çalışıyor ama içim karanlık,bipolar,dsm5_augmented
+"Bir süredir herkesin beni izlediğini, eleştirdiğini hissediyorum",anksiyete,dsm5_augmented
+"Okuduğumu anlayamıyorum, zihnim sürekli dağılıyor",depresyon,dsm5_base
+Bu aralar çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum,bipolar,dsm5_augmented
+"Aniden çok yoğun bir korku sardı beni, sebepsiz",anksiyete,dsm5_base
+"Son dönemde sabahları uyandığımda yoğun bir üzüntü hissediyorum, gün boyu devam ediyor",depresyon,dsm5_augmented
+"Sürekli gergin olmaktan bitkin düşüyorum çünkü oturamıyorum, sürekli hareket etmem gerekiyor",anksiyete,dsm5_combined
+"Teslim tarihleri üst üste, geceleri rahat uyuyamıyorum",stres,boundary
+"Yemek yemeyi unutuyorum, iştahım yok zaten",depresyon,dsm5_base
+"Sürekli bir şeylere yetişmeye çalışıyorum çünkü her sabah kalkmak işkence, gitmek istemiyorum",stres,dsm5_combined
+"Bugün kendimi gayet iyi hissediyorum, her şey yolunda ve sakin bir gün geçti, özel bir durum olmadı",normal,dsm5_combined
+Her an kötü bir haber alacakmış gibi hissediyorum,anksiyete,dsm5_base
+"Bu akşam bir gün her şeyi yapabileceğimi hissediyorum, ertesi gün yaprak gibi",bipolar,dsm5_augmented
+"Günlerdir kabuslar görüyorum, uyumaktan korkuyorum",depresyon,dsm5_augmented
+"Uzun süredir arkadaşlarımla güzel vakit geçirdim, keyfim yerinde",normal,dsm5_augmented
+"Son birkaç gündür hareket etmek bile çok zor geliyor, vücudum ağır",depresyon,dsm5_augmented
+"Son birkaç gündür telefonlara cevap vermiyorum, mesajları okumuyorum",depresyon,dsm5_augmented
+"Bir süredir i̇çimde bir sıkıntı var, rahat edemiyorum",anksiyete,dsm5_augmented
+Bugün çok erken uyanıyorum ve bir daha uyuyamıyorum,depresyon,dsm5_augmented
+"Çok iş var yetişmiyor, bu durumdan çıkamayacağım gibi",anksiyete,boundary
+"Modum saatler içinde bile değişebiliyor ve son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok",bipolar,dsm5_combined
+"Günlük işlerimi yaptım, akşam dinlendim, rutin işlerimi hallettim, her şey standart",normal,dsm5_combined
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Çok fazla sorumluluk var, altından kalkamıyorum. Evde de rahat edemiyorum, kafam sürekli işte. Zaman akıp gidiyor, hiçbir şey yapamıyorum. Ne zaman biter bu. Midem sürekli bulanıyor, yiyemiyorum.",stres,journal_template
+Bir süredir mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor,anksiyete,dsm5_augmented
+"Çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum, kendimi durduramıyorum, sürekli bir şeyler yapmalıyım",bipolar,dsm5_combined
+"Her sabah kalkmak işkence, gitmek istemiyorum",stres,dsm5_base
+"Ağlarken bile içimde bir huzursuzluk, durgunluk yok",bipolar,dsm5_base
+"Yarınlar için hiçbir planım yok, anlamsız geliyor",depresyon,dsm5_base
+"Aniden çok yoğun bir korku sardı beni, sebepsiz fakat gerginlikten çevremdekilere de kötü davranıyorum",anksiyete,dsm5_combined
+"Hiçbir şeyi başaramıyorum, tam bir başarısızım",depresyon,dsm5_base
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Kendime zaman ayıramıyorum, tükeniyorum. Evde de rahat edemiyorum, kafam sürekli işte. İşte sürekli bir koşuşturma, duramıyorum. Ne zaman biter bu. Her şey çok fazla geliyor, bunalıyorum.",stres,journal_template
+"Bugün verimli bir gün geçirdim, kendimle barışığım, arkadaşlarımla güzel vakit geçirdim, keyfim yerinde",normal,dsm5_combined
+"Bugün panik atak geçirdim sanırım. Vücudum sürekli gergin, gevşeyemiyorum. Bir anda nefesim kesildi, kalbim çok hızlı attı. Kafam başka yerde, burada değilim sanki. Şimdi biraz daha iyiyim ama hala tedirginim. Kaygılarım kontrolden çıktı, başa çıkamıyorum.",anksiyete,journal_template
+Geçen haftadan beri bazı günler zor oluyor ama genel olarak iyiyim,normal,dsm5_augmented
+Hafif kaygı var ama kontrol altında,normal,boundary
+"Kafam başka yerde, burada değilim sanki hatta topluluk içinde yargılanacağımdan çok korkuyorum",anksiyete,dsm5_combined
+"İnsanların önünde konuşmak beni çok korkutuyor üstelik herkesin beni izlediğini, eleştirdiğini hissediyorum",anksiyete,dsm5_combined
+"Gün 24 saat yetmiyor, yapılacaklar bitmiyor",stres,dsm5_base
+Dengeli ve sakin hissediyorum kendimi,normal,dsm5_base
+"Son bir haftadır sabrım tükendi, en küçük şeyde patlıyorum",stres,dsm5_augmented
+Bazı günler zor oluyor ama genel olarak iyiyim fakat biraz stresli bir dönem ama idare edebiliyorum,normal,dsm5_combined
+"Kendimi son derece mutsuz hissediyorum, bu his günlerdir geçmiyor",depresyon,dsm5_base
+"Bu akşam çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor",bipolar,dsm5_augmented
+"Hareket etmek bile çok zor geliyor, vücudum ağır",depresyon,dsm5_base
+"Dün gece çok az uyudum ama hiç yorgun değilim. Bir ay önce uçuyordum, şimdi en derin çukurdayım. Kafamda binlerce fikir var, hepsini hayata geçirmek istiyorum. Sabah çok enerjikken akşam yıkılıyorum. Ama geçen ay yerden kalkamıyordum. Bazen günlerce çok mutlu oluyorum, sonra ani bir düşüş.",bipolar,journal_template
+"Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor çünkü geleceğe dair yoğun bir endişe içindeyim, rahat edemiyorum",anksiyete,dsm5_combined
+"Sosyal ortamlarda kendimi çok garip hissediyorum çünkü omuzlarım ve boynum çok gergin, ağrıyor",anksiyete,dsm5_combined
+"Herkes bekliyor benden ama yapamıyorum, baskı boğuyor",anksiyete,boundary
+Bu sabah sosyal ortamlarda kendimi çok garip hissediyorum,anksiyete,dsm5_augmented
+"Kitap okudum, kendimi geliştirdim",normal,dsm5_base
+"Bir süredir kendimi son derece mutsuz hissediyorum, bu his günlerdir geçmiyor",depresyon,dsm5_augmented
+"Hayatımda mükemmel değil her şey. İşte bazen stres, bazen eve yorgun geliyorum. Ama genel olarak dengedeyim. İyi günler de var, zor günler de. Normal işte.",normal,long_complex
+"Uyku 3-4 saat yetiyor, enerjim bitmiyor ayrıca ruh halim çok hızlı değişiyor, kendim bile şaşırıyorum",bipolar,dsm5_combined
+"Okuduğumu anlayamıyorum, zihnim sürekli dağılıyor ve ailemle bile görüşmek istemiyorum, onları da üzüyorum",depresyon,dsm5_combined
+Manik dönemden sonra çöküş çok ağır oluyor,bipolar,dsm5_base
+Bu durumdan hiç çıkamayacakmışım gibi hissediyorum ama kendime bakmak anlamsız geliyor,depresyon,dsm5_combined
+"Son birkaç gün çok gariptim. Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Bir gün her şeyi yapabileceğimi hissediyorum, ertesi gün yaprak gibi. Bu iniş çıkışlar beni bitiriyor. Uykusuzum ama yorgunum, enerjik ama umutsuzum.",bipolar,journal_template
+"İşler yoğun ve ben yetemiyorum, bu düşünce çıkmıyor kafamdan",anksiyete,boundary
+"Her gün yeni görevler ekleniyor, bunalıyorum",stres,dsm5_base
+"Bu aralar tamamen tükendim, devam edemiyorum",stres,dsm5_augmented
+"Son zamanlarda aniden çok yoğun bir korku sardı beni, sebepsiz",anksiyete,dsm5_augmented
+"Kendime zaman ayıramıyorum, tükeniyorum",stres,dsm5_base
+"Ailemle bile görüşmek istemiyorum, onları da üzüyorum",depresyon,dsm5_base
+"Mutlu dönemler kısa, sonra uzun karanlık başlıyor",bipolar,boundary
+"Son dönemde duygularım bir roller coaster gibi, kontrol edemiyorum",bipolar,dsm5_augmented
+"Evden çıkmıyorum günlerdir, dışarısı çok zor geliyor",depresyon,dsm5_base
+Bu akşam hayatımın düzeleceğine inanmıyorum artık,depresyon,dsm5_augmented
+"Uzun süredir fikirlerim çok hızlı geliyor, yetişemiyorum",bipolar,dsm5_augmented
+Uzun süredir her an kötü bir haber alacakmış gibi hissediyorum,anksiyete,dsm5_augmented
+"Haftalardır arkadaşlarımla görüşmek bile istemiyorum, eskisi gibi keyif almıyorum",depresyon,dsm5_augmented
+"Son dönemde endişelerimi durduramıyorum, kafam hiç susmuyorum",anksiyete,dsm5_augmented
+"Teslim tarihleri yetişmiyor, panik içindeyim",stres,dsm5_base
+"Normal tempoda bir gün, dengeli geçti",normal,dsm5_base
+"Gece kaygıyla uyanıyorum, ter içindeyim",anksiyete,dsm5_base
+"Zamanım hiç yetmiyor, sürekli gecikiyorum, zaman akıp gidiyor, hiçbir şey yapamıyorum",stres,dsm5_combined
+"Çevremdekiler beni sakinleştirmeye çalışıyor ama dinlemiyorum. o kadar iyi hissediyordum ki, bu düşüş daha da zor",bipolar,dsm5_combined
+"Bugün güzel bir gün geçirdim. Erken yattım, sabah dinlenmiş uyandım. İşte verimli oldum, akşam arkadaşlarla buluştuk. Bugün normal bir gündü, iniş çıkış olmadan geçti. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Bugün kendime zaman ayırdım, çok iyi geldi.",normal,journal_template
+"İş yükü altında eziliyorum. Verimim düştü, yetiştiremiyorum, stres artıyor. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. İş yükü altında eziliyorum, başa çıkamıyorum. Bu tempoda devam edemeyeceğim. Tamamen tükendim, devam edemiyorum.",stres,journal_template
+İçimdeki bu boşluk hissi dayanılmaz boyutlara ulaştı,depresyon,dsm5_base
+"Son birkaç gün çok gariptim. Kafam çok hızlı çalışıyor ama içim karanlık. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. O kadar iyi hissediyordum ki, bu düşüş daha da zor. Bu iniş çıkışlar beni bitiriyor. İnişli çıkışlı bir hayat yaşıyorum, dengesizim.",bipolar,journal_template
+"Normal bir gündü, şikayet yok. Bazı günler zor oluyor ama genel olarak iyiyim. Sabah spor yaptım, gün boyu enerjik hissettim. Hayatın iniş çıkışları normal, başa çıkabiliyorum. Akşam kitap okuyorum, huzurluyum. Egzersiz yaptım, kendimi enerjik hissediyorum.",normal,journal_template
+"Son bir haftadır her şey çok ağır geliyor. İçimdeki bu boşluk hissi dayanılmaz boyutlara ulaştı. İşe gitmek için kendimi zorluyorum ama orada da verimli olamıyorum. Kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim. Bu döngüden çıkamıyorum. Yemek yemek bile anlamsız geliyor, tadı yok hiçbir şeyin.",depresyon,journal_template
+"Bugün panik atak geçirdim sanırım. Yerinde duramıyorum, sürekli bir tedirginlik var. Bir anda nefesim kesildi, kalbim çok hızlı attı. Oturamıyorum, sürekli hareket etmem gerekiyor. Şimdi biraz daha iyiyim ama hala tedirginim. Ne kadar uğraşsam da sakinleşemiyorum.",anksiyete,journal_template
+"Salı kendimi dünyanın en güçlüsü gibi hissettim. Her şeyi başarabilirim dedim. Perşembe bir şey oldu, düşmeye başladım. Cuma yataktaydım. Cumartesi de, pazar da.",bipolar,long_complex
+"Birden çok projeye başladım, hepsini bitireceğim",bipolar,dsm5_base
+"En küçük şeyde patlıyorum, kendimi kontrol edemiyorum bunun yanında ne kadar uğraşsam da sakinleşemiyorum",anksiyete,dsm5_combined
+"Eskiden sevdiğim şeyleri düşünüyorum. Arkadaşlarla buluşmalar, hobiler, planlar... Şimdi hiçbiri çekici gelmiyor. Geçen ay arkadaş aradı, bahane uydurdum. Kendimi zorlasam da keyif alamıyorum.",depresyon,long_complex
+Stres yüzünden kilo aldım,stres,dsm5_base
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Zihnimde sürekli endişeler dönüyor, iş yapamıyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Sürekli gergin olmaktan bitkin düşüyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. İçimde bir sıkıntı var, rahat edemiyorum.",anksiyete,journal_template
+Hayatımın düzeleceğine inanmıyorum artık,depresyon,dsm5_base
+"Fiziksel ve mental olarak bitkin düştüm fakat her sabah kalkmak işkence, gitmek istemiyorum",stres,dsm5_combined
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Zamanım hiç yetmiyor, sürekli gecikiyorum. Evde de rahat edemiyorum, kafam sürekli işte. İşte sürekli bir koşuşturma, duramıyorum. Ne zaman biter bu. Çok fazla sorumluluk var, altından kalkamıyorum.",stres,journal_template
+"Nefes alamıyorum, boğuluyormuşum gibi hissediyorum oysa kaygı yüzünden hiçbir şeye odaklanamıyorum",anksiyete,dsm5_combined
+"Mail atmam lazım ama yazamıyorum, ya yanlış yazarsam",anksiyete,boundary
+Son bir haftadır dış görünüşüm umurumda değil artık,depresyon,dsm5_augmented
+"Bugün panik atak geçirdim sanırım. Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor. Bir anda nefesim kesildi, kalbim çok hızlı attı. Sürekli gergin olmaktan bitkin düşüyorum. Şimdi biraz daha iyiyim ama hala tedirginim. Endişelerimi durduramıyorum, kafam hiç susmuyorum.",anksiyete,journal_template
+"Normal bir gündü, şikayet yok. Egzersiz yaptım, kendimi enerjik hissediyorum. Sabah spor yaptım, gün boyu enerjik hissettim. İşler yolunda gidiyor, stabil hissediyorum. Akşam kitap okuyorum, huzurluyum. Bugün kendime zaman ayırdım, çok iyi geldi.",normal,journal_template
+"Uyku düzenim tamamen bozuldu, gece gündüz karıştı",depresyon,dsm5_base
+"İşe odaklanamıyorum, verimim çok düştü oysa i̇leride güzel günler göreceğimi düşünemiyorum",depresyon,dsm5_combined
+"Zamanım hiç yetmiyor, sürekli gecikiyorum",stres,dsm5_base
+"Ruh halim sinüs eğrisi, tepeler kısa dipler uzun",bipolar,boundary
+"İş yükü altında eziliyorum. Kendime zaman ayıramıyorum, tükeniyorum. Teslim tarihleri birbirini kovalıyor, hiçbirine yetişemiyorum. Geceleri uyuyamıyorum, işler kafamdan çıkmıyor. Bu tempoda devam edemeyeceğim. Kaslarım çok gergin, sırtım ağrıyor.",stres,journal_template
+"Yerinde duramıyorum, sürekli bir tedirginlik var",anksiyete,dsm5_base
+"İnsanlardan kaçıyorum, sosyal ortamlardan uzak duruyorum ve hayatımın düzeleceğine inanmıyorum artık",depresyon,dsm5_combined
+"Her sabah kalkmak işkence, gitmek istemiyorum ama dinlenmeye vakit yok, sürekli çalışmak zorundayım",stres,dsm5_combined
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Aniden çok yoğun bir korku sardı beni, sebepsiz. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Kaygı yüzünden hiçbir şeye odaklanamıyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor.",anksiyete,journal_template
+"Bugün yine o karanlık bulut üzerimde. Uyku düzenim tamamen bozuldu, gece gündüz karıştı. Eskiden mutlu olduğum şeyleri düşününce içim daha da kararıyor. Evden çıkmak için kendimi zorluyorum ama yapamıyorum. Kimseyle konuşmak istemiyorum. Hayatımın düzeleceğine inanmıyorum artık.",depresyon,journal_template
+"Uzun süredir geçmişte yaptığım hatalar kafamdan çıkmıyor, kendimi affedemiyorum",depresyon,dsm5_augmented
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. En küçük şeyde patlıyorum, kendimi kontrol edemiyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. İçimde bir sıkıntı var, rahat edemiyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Mantıklı düşünmeye çalışıyorum ama kaygı galip geliyor.",anksiyete,journal_template
+"Geceleri saatlerce uyuyamıyorum, sabaha kadar düşünüyorum",depresyon,dsm5_base
+"Bugün güzel bir gün geçirdim. Bugün kendimi gayet iyi hissediyorum, her şey yolunda. İşte verimli oldum, akşam arkadaşlarla buluştuk. Bugün normal bir gündü, iniş çıkış olmadan geçti. Hayat bazen zorlaşıyor ama genel olarak iyiyim. Normal tempoda bir gün, dengeli geçti.",normal,journal_template
+"Egzersiz yaptım, kendimi enerjik hissediyorum",normal,dsm5_base
+Bazen endişeleniyorum ama abartmıyorum,normal,boundary
+"Sabahtan beri içimde bir sıkıntı var, duramıyorum. Vücudum sürekli gergin, gevşeyemiyorum. Yarınki toplantıyı düşündükçe kalbim hızlanıyor. Nefes alamıyorum, boğuluyormuşum gibi hissediyorum. Ya bir şey yanlış giderse diye kafam durmaksızın çalışıyor. Sürekli bir şeylerin kötü gideceği hissine kapılıyorum.",anksiyete,journal_template
+"Riskli davranışlar sergiliyorum, sonuçları düşünmüyorum çünkü son günlerde enerjim inanılmaz yüksek, uyumaya ihtiyacım yok",bipolar,dsm5_combined
+"Günlük işlerimi yaptım, akşam dinlendim hatta bazı günler zor oluyor ama genel olarak iyiyim",normal,dsm5_combined
+"Son dönemde sakin bir gün geçti, özel bir durum olmadı",normal,dsm5_augmented
+Bir süredir modum saatler içinde bile değişebiliyor,bipolar,dsm5_augmented
+"Zaman akıp gidiyor, hiçbir şey yapamıyorum ve stres yüzünden ailemle kavga ediyorum",stres,dsm5_combined
+Zorluklar var ama üstesinden geliyorum,normal,dsm5_base
+"Son birkaç gün çok gariptim. Birden çok projeye başladım, hepsini bitireceğim. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Uykusuzum ama yorgunum, enerjik ama umutsuzum. Bu iniş çıkışlar beni bitiriyor. Bir gün her şeyi yapabileceğimi hissediyorum, ertesi gün yaprak gibi.",bipolar,journal_template
+"Haftalardır müzik dinlemek, film izlemek, hiçbir şey mutlu etmiyor",depresyon,dsm5_augmented
+"Uyumadan önce kafam durmuyor, saatlerce düşünüyorum",anksiyete,dsm5_base
+"Bu aralar her şeyi ağır çekimde yapıyorum, enerjim yok",depresyon,dsm5_augmented
+"Bu akşam kendimi durduramıyorum, sürekli bir şeyler yapmalıyım",bipolar,dsm5_augmented
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Her sabah kalkmak işkence, gitmek istemiyorum. Evde de rahat edemiyorum, kafam sürekli işte. Her gün yeni görevler ekleniyor, bunalıyorum. Ne zaman biter bu. Deadline'lar üst üste geldi, nefes alamıyorum.",stres,journal_template
+"Kendimi tamamen değersiz hissediyorum, kimsenin umurunda değilim bunun yanında arkadaşlarımla görüşmek bile istemiyorum, eskisi gibi keyif almıyorum",depresyon,dsm5_combined
+"Sınav var ama çalışamadım, hem kaygı hem suçluluk",anksiyete,boundary
+"Son birkaç gün çok gariptim. O kadar iyi hissediyordum ki, bu düşüş daha da zor. Önceki hafta sanki süper güçlerim varmış gibi hissediyordum, şimdi derin bir çukurdayım. Uyku 3-4 saat yetiyor, enerjim bitmiyor. Bu iniş çıkışlar beni bitiriyor. Bir ay önce uçuyordum, şimdi en derin çukurdayım.",bipolar,journal_template
+"Geceleri uyuyamıyorum, işler kafamdan çıkmıyor ama zamanım hiç yetmiyor, sürekli gecikiyorum",stres,dsm5_combined
+"Çok fazla konuşuyorum, düşüncelerim çok hızlı akıyor",bipolar,dsm5_base
+Sabah çok enerjikken akşam yıkılıyorum,bipolar,dsm5_base
+"Bugün ofiste çok çalıştım ama yarına yetişmesi gereken iş hala bitmedi. Gün 24 saat yetmiyor, yapılacaklar bitmiyor. Evde de rahat edemiyorum, kafam sürekli işte. Teslim tarihleri yetişmiyor, panik içindeyim. Ne zaman biter bu. Deadline'lar üst üste geldi, nefes alamıyorum.",stres,journal_template

@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Analiz - MindFlow{% endblock %}
+
+{% block content %}
+<div class="analytics-container">
+    <div class="analytics-header">
+        <h1><i class="fas fa-chart-line"></i> Duygusal Analiz</h1>
+        <p>Son 30 günlük ruh sağlığı özeti</p>
+    </div>
+    
+    <!-- Stats Grid -->
+    <div class="stats-grid" id="analytics-stats">
+        <div class="card glass-card stat-card">
+            <div class="stat-value" id="total-entries">-</div>
+            <div class="stat-label">Toplam Günlük</div>
+        </div>
+        <div class="card glass-card stat-card">
+            <div class="stat-value" id="days-span">-</div>
+            <div class="stat-label">Gün Aralığı</div>
+        </div>
+        <div class="card glass-card stat-card">
+            <div class="stat-value" id="dominant-mood">-</div>
+            <div class="stat-label">Baskın Duygu</div>
+        </div>
+    </div>
+    
+    <!-- Mood Distribution Chart -->
+    <div class="card glass-card chart-card">
+        <h3 class="chart-title">
+            <i class="fas fa-chart-bar"></i> Duygu Dağılımı
+        </h3>
+        <div id="analytics-summary">
+            <div class="loading"><div class="spinner"></div></div>
+        </div>
+    </div>
+    
+    <!-- Mood Legend -->
+    <div class="card glass-card legend-card">
+        <h3 class="chart-title">
+            <i class="fas fa-info-circle"></i> Duygu Sınıfları
+        </h3>
+        <div class="mood-legend">
+            <div class="legend-item">
+                <div class="legend-color normal"></div>
+                <div class="legend-text">
+                    <strong>Normal</strong>
+                    <span>Dengeli duygusal durum</span>
+                </div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color stres"></div>
+                <div class="legend-text">
+                    <strong>Stres</strong>
+                    <span>Stres ve tükenmişlik</span>
+                </div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color anksiyete"></div>
+                <div class="legend-text">
+                    <strong>Anksiyete</strong>
+                    <span>Kaygı ve endişe</span>
+                </div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color depresyon"></div>
+                <div class="legend-text">
+                    <strong>Depresyon</strong>
+                    <span>Depresif duygu durumu</span>
+                </div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color bipolar"></div>
+                <div class="legend-text">
+                    <strong>Bipolar</strong>
+                    <span>Duygudurum dalgalanması</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

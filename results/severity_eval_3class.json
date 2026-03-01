@@ -1,0 +1,747 @@
+[
+  {
+    "timestamp": "2025-12-30T21:05:47.571855",
+    "severity_mode": "3class",
+    "data": {
+      "train_file": "mood_journal\\data\\depression_severity_balanced_3class.csv",
+      "clinical_file": "mood_journal\\data\\clinical_mood_dataset_v2.csv",
+      "num_train_samples": 2242,
+      "num_val_samples": 518,
+      "num_test_samples": 690
+    },
+    "config": {
+      "base_model": "dbmdz/distilbert-base-turkish-cased",
+      "num_epochs": 10,
+      "batch_size": 8,
+      "learning_rate": 2e-05,
+      "lambda_severity": 0.4,
+      "max_length": 256,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "early_stopping_patience": 3
+    },
+    "metrics": {
+      "main_task": {
+        "task_name": "5-class mood classification",
+        "labels": [
+          "anksiyete",
+          "bipolar",
+          "depresyon",
+          "normal",
+          "stres"
+        ],
+        "accuracy": 0.9681,
+        "macro_f1": 0.9118,
+        "weighted_f1": 0.9694,
+        "per_class": {
+          "anksiyete": {
+            "precision": 0.9459,
+            "recall": 0.9722,
+            "f1": 0.9589
+          },
+          "bipolar": {
+            "precision": 0.7273,
+            "recall": 0.8889,
+            "f1": 0.8
+          },
+          "depresyon": {
+            "precision": 0.9982,
+            "recall": 0.9731,
+            "f1": 0.9855
+          },
+          "normal": {
+            "precision": 0.925,
+            "recall": 0.9737,
+            "f1": 0.9487
+          },
+          "stres": {
+            "precision": 0.8056,
+            "recall": 0.9355,
+            "f1": 0.8657
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            7,
+            543,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            37,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            29
+          ]
+        ],
+        "num_eval_samples": 690
+      },
+      "severity_task": {
+        "num_classes": 3,
+        "labels": [
+          "minimal",
+          "hafif",
+          "orta_agir"
+        ],
+        "accuracy": 0.7598,
+        "macro_f1": 0.7431,
+        "weighted_f1": 0.7637,
+        "per_class": {
+          "minimal": {
+            "precision": 0.8642,
+            "recall": 0.7749,
+            "f1": 0.8171
+          },
+          "hafif": {
+            "precision": 0.7476,
+            "recall": 0.713,
+            "f1": 0.7299
+          },
+          "orta_agir": {
+            "precision": 0.6145,
+            "recall": 0.7669,
+            "f1": 0.6823
+          }
+        },
+        "confusion_matrix": [
+          [
+            210,
+            16,
+            45
+          ],
+          [
+            12,
+            77,
+            19
+          ],
+          [
+            21,
+            10,
+            102
+          ]
+        ],
+        "num_eval_samples": 512
+      }
+    },
+    "output_dir": "models\\multitask-severity-3class"
+  },
+  {
+    "timestamp": "2025-12-30T21:39:38.436003",
+    "severity_mode": "3class",
+    "data": {
+      "train_file": "mood_journal\\data\\depression_severity_balanced_3class.csv",
+      "clinical_file": "mood_journal\\data\\clinical_mood_dataset_v2.csv",
+      "num_train_samples": 2242,
+      "num_val_samples": 518,
+      "num_test_samples": 690
+    },
+    "config": {
+      "base_model": "dbmdz/distilbert-base-turkish-cased",
+      "num_epochs": 10,
+      "batch_size": 8,
+      "learning_rate": 2e-05,
+      "lambda_severity": 0.4,
+      "max_length": 256,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "early_stopping_patience": 3
+    },
+    "metrics": {
+      "main_task": {
+        "task_name": "5-class mood classification",
+        "labels": [
+          "anksiyete",
+          "bipolar",
+          "depresyon",
+          "normal",
+          "stres"
+        ],
+        "accuracy": 0.9681,
+        "macro_f1": 0.9118,
+        "weighted_f1": 0.9694,
+        "per_class": {
+          "anksiyete": {
+            "precision": 0.9459,
+            "recall": 0.9722,
+            "f1": 0.9589
+          },
+          "bipolar": {
+            "precision": 0.7273,
+            "recall": 0.8889,
+            "f1": 0.8
+          },
+          "depresyon": {
+            "precision": 0.9982,
+            "recall": 0.9731,
+            "f1": 0.9855
+          },
+          "normal": {
+            "precision": 0.925,
+            "recall": 0.9737,
+            "f1": 0.9487
+          },
+          "stres": {
+            "precision": 0.8056,
+            "recall": 0.9355,
+            "f1": 0.8657
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            7,
+            543,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            37,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            29
+          ]
+        ],
+        "num_eval_samples": 690
+      },
+      "severity_task": {
+        "num_classes": 3,
+        "labels": [
+          "minimal",
+          "hafif",
+          "orta_agir"
+        ],
+        "accuracy": 0.7598,
+        "macro_f1": 0.7431,
+        "weighted_f1": 0.7637,
+        "per_class": {
+          "minimal": {
+            "precision": 0.8642,
+            "recall": 0.7749,
+            "f1": 0.8171
+          },
+          "hafif": {
+            "precision": 0.7476,
+            "recall": 0.713,
+            "f1": 0.7299
+          },
+          "orta_agir": {
+            "precision": 0.6145,
+            "recall": 0.7669,
+            "f1": 0.6823
+          }
+        },
+        "confusion_matrix": [
+          [
+            210,
+            16,
+            45
+          ],
+          [
+            12,
+            77,
+            19
+          ],
+          [
+            21,
+            10,
+            102
+          ]
+        ],
+        "num_eval_samples": 512
+      }
+    },
+    "output_dir": "models\\multitask-severity-3class"
+  },
+  {
+    "timestamp": "2025-12-30T21:53:07.035719",
+    "severity_mode": "3class",
+    "data": {
+      "train_file": "mood_journal\\data\\depression_severity_balanced_3class.csv",
+      "clinical_file": "mood_journal\\data\\clinical_mood_dataset_v2.csv",
+      "num_train_samples": 2242,
+      "num_val_samples": 518,
+      "num_test_samples": 690
+    },
+    "config": {
+      "base_model": "dbmdz/distilbert-base-turkish-cased",
+      "num_epochs": 10,
+      "batch_size": 8,
+      "learning_rate": 2e-05,
+      "lambda_severity": 0.4,
+      "max_length": 256,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "early_stopping_patience": 3
+    },
+    "metrics": {
+      "main_task": {
+        "task_name": "5-class mood classification",
+        "labels": [
+          "anksiyete",
+          "bipolar",
+          "depresyon",
+          "normal",
+          "stres"
+        ],
+        "accuracy": 0.9681,
+        "macro_f1": 0.9118,
+        "weighted_f1": 0.9694,
+        "per_class": {
+          "anksiyete": {
+            "precision": 0.9459,
+            "recall": 0.9722,
+            "f1": 0.9589
+          },
+          "bipolar": {
+            "precision": 0.7273,
+            "recall": 0.8889,
+            "f1": 0.8
+          },
+          "depresyon": {
+            "precision": 0.9982,
+            "recall": 0.9731,
+            "f1": 0.9855
+          },
+          "normal": {
+            "precision": 0.925,
+            "recall": 0.9737,
+            "f1": 0.9487
+          },
+          "stres": {
+            "precision": 0.8056,
+            "recall": 0.9355,
+            "f1": 0.8657
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            7,
+            543,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            37,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            29
+          ]
+        ],
+        "num_eval_samples": 690
+      },
+      "severity_task": {
+        "num_classes": 3,
+        "labels": [
+          "minimal",
+          "hafif",
+          "orta_agir"
+        ],
+        "accuracy": 0.7598,
+        "macro_f1": 0.7431,
+        "weighted_f1": 0.7637,
+        "per_class": {
+          "minimal": {
+            "precision": 0.8642,
+            "recall": 0.7749,
+            "f1": 0.8171
+          },
+          "hafif": {
+            "precision": 0.7476,
+            "recall": 0.713,
+            "f1": 0.7299
+          },
+          "orta_agir": {
+            "precision": 0.6145,
+            "recall": 0.7669,
+            "f1": 0.6823
+          }
+        },
+        "confusion_matrix": [
+          [
+            210,
+            16,
+            45
+          ],
+          [
+            12,
+            77,
+            19
+          ],
+          [
+            21,
+            10,
+            102
+          ]
+        ],
+        "num_eval_samples": 512
+      }
+    },
+    "output_dir": "models\\multitask-severity-3class"
+  },
+  {
+    "timestamp": "2025-12-30T22:22:24.501504",
+    "severity_mode": "3class",
+    "data": {
+      "train_file": "mood_journal\\data\\depression_severity_balanced_3class.csv",
+      "clinical_file": "mood_journal\\data\\clinical_mood_dataset_v2.csv",
+      "num_train_samples": 2242,
+      "num_val_samples": 518,
+      "num_test_samples": 690
+    },
+    "config": {
+      "base_model": "dbmdz/distilbert-base-turkish-cased",
+      "num_epochs": 10,
+      "batch_size": 8,
+      "learning_rate": 2e-05,
+      "lambda_severity": 0.4,
+      "max_length": 256,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "early_stopping_patience": 3
+    },
+    "metrics": {
+      "main_task": {
+        "task_name": "5-class mood classification",
+        "labels": [
+          "anksiyete",
+          "bipolar",
+          "depresyon",
+          "normal",
+          "stres"
+        ],
+        "accuracy": 0.9681,
+        "macro_f1": 0.9118,
+        "weighted_f1": 0.9694,
+        "per_class": {
+          "anksiyete": {
+            "precision": 0.9459,
+            "recall": 0.9722,
+            "f1": 0.9589
+          },
+          "bipolar": {
+            "precision": 0.7273,
+            "recall": 0.8889,
+            "f1": 0.8
+          },
+          "depresyon": {
+            "precision": 0.9982,
+            "recall": 0.9731,
+            "f1": 0.9855
+          },
+          "normal": {
+            "precision": 0.925,
+            "recall": 0.9737,
+            "f1": 0.9487
+          },
+          "stres": {
+            "precision": 0.8056,
+            "recall": 0.9355,
+            "f1": 0.8657
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            7,
+            543,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            37,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            29
+          ]
+        ],
+        "num_eval_samples": 690
+      },
+      "severity_task": {
+        "num_classes": 3,
+        "labels": [
+          "minimal",
+          "hafif",
+          "orta_agir"
+        ],
+        "accuracy": 0.7598,
+        "macro_f1": 0.7431,
+        "weighted_f1": 0.7637,
+        "per_class": {
+          "minimal": {
+            "precision": 0.8642,
+            "recall": 0.7749,
+            "f1": 0.8171
+          },
+          "hafif": {
+            "precision": 0.7476,
+            "recall": 0.713,
+            "f1": 0.7299
+          },
+          "orta_agir": {
+            "precision": 0.6145,
+            "recall": 0.7669,
+            "f1": 0.6823
+          }
+        },
+        "confusion_matrix": [
+          [
+            210,
+            16,
+            45
+          ],
+          [
+            12,
+            77,
+            19
+          ],
+          [
+            21,
+            10,
+            102
+          ]
+        ],
+        "num_eval_samples": 512
+      }
+    },
+    "output_dir": "models\\multitask-severity-3class"
+  },
+  {
+    "timestamp": "2026-01-02T17:54:50.583740",
+    "severity_mode": "3class",
+    "data": {
+      "train_file": "mood_journal\\data\\depression_severity_balanced_3class.csv",
+      "clinical_file": "mood_journal\\data\\clinical_mood_dataset_v2.csv",
+      "num_train_samples": 2892,
+      "num_val_samples": 668,
+      "num_test_samples": 890
+    },
+    "config": {
+      "base_model": "dbmdz/distilbert-base-turkish-cased",
+      "num_epochs": 3,
+      "batch_size": 8,
+      "learning_rate": 2e-05,
+      "lambda_severity": 0.4,
+      "max_length": 256,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "early_stopping_patience": 3
+    },
+    "metrics": {
+      "main_task": {
+        "task_name": "5-class mood classification",
+        "labels": [
+          "anksiyete",
+          "bipolar",
+          "depresyon",
+          "normal",
+          "stres"
+        ],
+        "accuracy": 0.8854,
+        "macro_f1": 0.8487,
+        "weighted_f1": 0.8909,
+        "per_class": {
+          "anksiyete": {
+            "precision": 0.6636,
+            "recall": 0.9605,
+            "f1": 0.7849
+          },
+          "bipolar": {
+            "precision": 0.8553,
+            "recall": 0.9701,
+            "f1": 0.9091
+          },
+          "depresyon": {
+            "precision": 0.998,
+            "recall": 0.8545,
+            "f1": 0.9207
+          },
+          "normal": {
+            "precision": 0.8,
+            "recall": 0.9744,
+            "f1": 0.8786
+          },
+          "stres": {
+            "precision": 0.6495,
+            "recall": 0.8873,
+            "f1": 0.75
+          }
+        },
+        "confusion_matrix": [
+          [
+            73,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            65,
+            0,
+            2,
+            0
+          ],
+          [
+            33,
+            9,
+            511,
+            14,
+            31
+          ],
+          [
+            0,
+            1,
+            1,
+            76,
+            0
+          ],
+          [
+            4,
+            1,
+            0,
+            3,
+            63
+          ]
+        ],
+        "num_eval_samples": 890
+      },
+      "severity_task": {
+        "num_classes": 3,
+        "labels": [
+          "minimal",
+          "hafif",
+          "orta_agir"
+        ],
+        "accuracy": 0.5885,
+        "macro_f1": 0.4165,
+        "weighted_f1": 0.5413,
+        "per_class": {
+          "minimal": {
+            "precision": 0.7619,
+            "recall": 0.7429,
+            "f1": 0.7523
+          },
+          "hafif": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "orta_agir": {
+            "precision": 0.3826,
+            "recall": 0.7097,
+            "f1": 0.4972
+          }
+        },
+        "confusion_matrix": [
+          [
+            208,
+            0,
+            72
+          ],
+          [
+            29,
+            0,
+            70
+          ],
+          [
+            36,
+            0,
+            88
+          ]
+        ],
+        "num_eval_samples": 503
+      }
+    },
+    "output_dir": "models\\multitask-severity-3class"
+  }
+]

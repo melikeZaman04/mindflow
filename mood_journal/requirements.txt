@@ -1,0 +1,26 @@
+# Requirements for the `mood_journal` project (NLP prototype)
+# Python: 3.10+ is required for typing features used here
+# NOTE: Do not include a `python>=...` requirement for pip to install —
+# keep this as documentation only. If you want to enforce a Python version,
+# check your runtime or use tooling (pyproject, CI) instead.
+# python>=3.10
+
+# Core ML / NLP
+torch==2.2.0
+transformers==4.37.0
+
+# Data / ML utilities
+scikit-learn==1.3.2
+numpy==1.26.0
+pandas==2.2.3
+
+# Note: leave `tokenizers` unpinned so `transformers` can pull a compatible
+# version. Pin a compatible huggingface-hub for transformers 4.37.0.
+huggingface-hub==0.19.3
+joblib==1.3.1
+
+# Web Framework
+django>=5.2
+
+# Utilities
+safetensors

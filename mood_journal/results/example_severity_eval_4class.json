@@ -1,0 +1,69 @@
+[
+  {
+    "timestamp": "2025-12-27T14:35:12.789012",
+    "severity_mode": "4class",
+    "data": {
+      "train_file": "data/depression_severity_balanced.csv",
+      "clinical_file": "data/clinical_mood_dataset_v2.csv",
+      "num_train_samples": 4500,
+      "num_val_samples": 800,
+      "num_test_samples": 1100
+    },
+    "config": {
+      "base_model": "dbmdz/distilbert-base-turkish-cased",
+      "num_epochs": 10,
+      "batch_size": 8,
+      "learning_rate": 2e-05,
+      "lambda_severity": 0.4,
+      "max_length": 256,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "early_stopping_patience": 3
+    },
+    "metrics": {
+      "main_task": {
+        "task_name": "5-class mood classification",
+        "labels": ["anksiyete", "bipolar", "depresyon", "normal", "stres"],
+        "accuracy": 0.8680,
+        "macro_f1": 0.8554,
+        "weighted_f1": 0.8639,
+        "per_class": {
+          "anksiyete": { "precision": 0.8412, "recall": 0.8534, "f1": 0.8472 },
+          "bipolar": { "precision": 0.8012, "recall": 0.7845, "f1": 0.7927 },
+          "depresyon": { "precision": 0.8945, "recall": 0.9167, "f1": 0.9055 },
+          "normal": { "precision": 0.8856, "recall": 0.8723, "f1": 0.8789 },
+          "stres": { "precision": 0.8367, "recall": 0.8478, "f1": 0.8422 }
+        },
+        "confusion_matrix": [
+          [187, 8, 10, 9, 6],
+          [9, 172, 15, 12, 12],
+          [5, 10, 201, 3, 1],
+          [4, 7, 4, 191, 14],
+          [10, 12, 6, 9, 183]
+        ],
+        "num_eval_samples": 1100
+      },
+      "severity_task": {
+        "num_classes": 4,
+        "labels": ["minimal", "hafif", "orta", "agir"],
+        "accuracy": 0.7234,
+        "macro_f1": 0.6987,
+        "weighted_f1": 0.7156,
+        "per_class": {
+          "minimal": { "precision": 0.8012, "recall": 0.8345, "f1": 0.8175 },
+          "hafif": { "precision": 0.6823, "recall": 0.6512, "f1": 0.6664 },
+          "orta": { "precision": 0.6534, "recall": 0.6278, "f1": 0.6403 },
+          "agir": { "precision": 0.6712, "recall": 0.6823, "f1": 0.6767 }
+        },
+        "confusion_matrix": [
+          [125, 15, 7, 3],
+          [18, 65, 12, 5],
+          [5, 14, 55, 14],
+          [3, 6, 12, 61]
+        ],
+        "num_eval_samples": 420
+      }
+    },
+    "output_dir": "models/multitask-severity-4class"
+  }
+]

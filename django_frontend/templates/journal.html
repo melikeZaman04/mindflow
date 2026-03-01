@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Günlük Yaz - MindFlow{% endblock %}
+
+{% block content %}
+<div class="journal-container">
+    <div class="journal-header">
+        <h1><i class="fas fa-book-open"></i> Günlük Yaz</h1>
+        <p>Duygularınızı yazın, yapay zeka ile analiz edin</p>
+    </div>
+    
+    <div class="card glass-card journal-form">
+        <form id="journal-form">
+            <div class="form-group">
+                <label for="entry-date">
+                    <i class="fas fa-calendar-alt"></i> Tarih
+                </label>
+                <input type="date" id="entry-date" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="entry-text">
+                    <i class="fas fa-pen"></i> Bugün nasıl hissediyorsunuz?
+                </label>
+                <textarea id="entry-text" class="form-control" rows="8" 
+                    placeholder="Duygularınızı, düşüncelerinizi, yaşadıklarınızı buraya yazın..."
+                    required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-smile"></i> Bugünkü Ruh Haliniz (İsteğe Bağlı)
+                </label>
+                <input type="hidden" id="mood-input" name="mood">
+                <div class="mood-selector">
+                    <div class="mood-option" data-mood="very-happy">
+                        <span class="emoji">😊</span>
+                        <span class="label">Çok İyi</span>
+                    </div>
+                    <div class="mood-option" data-mood="happy">
+                        <span class="emoji">🙂</span>
+                        <span class="label">İyi</span>
+                    </div>
+                    <div class="mood-option" data-mood="neutral">
+                        <span class="emoji">😐</span>
+                        <span class="label">Normal</span>
+                    </div>
+                    <div class="mood-option" data-mood="sad">
+                        <span class="emoji">😔</span>
+                        <span class="label">Kötü</span>
+                    </div>
+                    <div class="mood-option" data-mood="very-sad">
+                        <span class="emoji">😢</span>
+                        <span class="label">Çok Kötü</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary submit-btn">
+                <i class="fas fa-paper-plane"></i> Kaydet ve Analiz Et
+            </button>
+        </form>
+        
+        <div id="analysis-result" class="analysis-result" style="display: none;"></div>
+    </div>
+    
+    <!-- Recent Entries -->
+    <div class="entries-section">
+        <div class="entries-header">
+            <h2><i class="fas fa-history"></i> Son Günlükleriniz</h2>
+        </div>
+        <div id="entries-list">
+            <div class="loading"><div class="spinner"></div></div>
+        </div>
+    </div>
+</div>
+{% endblock %}

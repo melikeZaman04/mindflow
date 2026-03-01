@@ -1,0 +1,30 @@
+id,raw_text,clean_text,label_5class,label_intensity,source,has_emoji,code_switching,split,meta
+1,"Bugün hiçbir şey yapmak istemiyorum, içimden hiç bir şey gelmiyor.",bugün hiçbir şey yapmak istemiyorum içimden hiç bir şey gelmiyor,depresyon,2,dummy_manual,0,0,train,"{""notes"": ""örnek cümle""}"
+2,"Yarınki sınav yüzünden kalbim küt küt atıyor, çok kaygılıyım.",yarınki sınav yüzünden kalbim küt küt atıyor çok kaygılıyım,anksiyete,2,dummy_manual,0,0,train,"{""notes"": ""örnek cümle""}"
+3,"Bugün işler üst üste geldi, çok gerginim ve başım ağrıyor.",bugün işler üst üste geldi çok gerginim ve başım ağrıyor,stres,2,dummy_manual,0,0,train,"{""notes"": ""örnek cümle""}"
+4,"Dün inanılmaz enerjiktim, bugün ise yataktan bile kalkmak istemiyorum.",dün inanılmaz enerjiktim bugün ise yataktan bile kalkmak istemiyorum,bipolar,2,dummy_manual,0,0,train,"{""notes"": ""örnek cümle""}"
+5,"Bugün hava güzeldi, biraz yürüyüş yaptım ve kendimi iyi hissediyorum :)",bugün hava güzeldi biraz yürüyüş yaptım ve kendimi iyi hissediyorum,normal,1,dummy_manual,1,0,train,"{""notes"": ""örnek cümle""}"
+6,"Sabah uyanınca yine hiçbir şeyin anlamı yokmuş gibi hissettim, yataktan zor kalktım.","sabah uyanınca yine hiçbir şeyin anlamı yokmuş gibi hissettim yataktan zor kalktım","depresyon",2,"manual_v1",0,0,"train","{}"
+7,"Eskiden sevdiğim şeylere bile artık heyecan duymuyorum, sadece boş boş ekrana bakıyorum.","eskiden sevdiğim şeylere bile artık heyecan duymuyorum sadece boş boş ekrana bakıyorum","depresyon",2,"manual_v1",0,0,"train","{}"
+8,"Sanki içimde sürekli bir ağırlık var, insanlarla konuşmak bile yorucu geliyor.","sanki içimde sürekli bir ağırlık var insanlarla konuşmak bile yorucu geliyor","depresyon",3,"manual_v1",0,0,"train","{}"
+9,"Bugün bütün gün odamda kaldım, mesajlara bile cevap vermek istemedim.","bugün bütün gün odamda kaldım mesajlara bile cevap vermek istemedim","depresyon",2,"manual_v1",0,0,"train","{}"
+
+10,"Yarınki mülakatı düşününce kalbim hızlanıyor, elim ayağım titriyor resmen.","yarınki mülakatı düşününce kalbim hızlanıyor elim ayağım titriyor resmen","anksiyete",2,"manual_v1",0,0,"train","{}"
+11,"En ufak bir ses duyduğumda irkiliyorum, sanki kötü bir şey olacakmış gibi.","en ufak bir ses duyduğumda irkiliyorum sanki kötü bir şey olacakmış gibi","anksiyete",2,"manual_v1",0,0,"train","{}"
+12,"Düşüncelerim sürekli 'ya şöyle olursa' 'ya böyle olursa' diye dönüp duruyor, kafam susmuyor.","düşüncelerim sürekli ya şöyle olursa ya böyle olursa diye dönüp duruyor kafam susmuyor","anksiyete",3,"manual_v1",0,0,"train","{}"
+13,"Gece yatmadan önce bile senaryolar kurup duruyorum, uykum kaçıyor.","gece yatmadan önce bile senaryolar kurup duruyorum uykum kaçıyor","anksiyete",2,"manual_v1",0,0,"train","{}"
+
+14,"Bugün derste o kadar çok şey üst üste geldi ki nefesim daraldı, başım zonkladı.","bugün derste o kadar çok şey üst üste geldi ki nefesim daraldı başım zonkladı","stres",2,"manual_v1",0,0,"train","{}"
+15,"Teslim tarihi yaklaşan projeler yüzünden omuzlarım beton gibi ağırlaştı.","teslim tarihi yaklaşan projeler yüzünden omuzlarım beton gibi ağırlaştı","stres",2,"manual_v1",0,0,"train","{}"
+16,"Sürekli yetiştirilecek işler düşünüyorum, sanki hiç durup nefes alamıyorum.","sürekli yetiştirilecek işler düşünüyorum sanki hiç durup nefes alamıyorum","stres",3,"manual_v1",0,0,"train","{}"
+17,"Bugün küçük bir aksilikte bile normalden fazla sinirlendim, gerilim hiç düşmedi.","bugün küçük bir aksilikte bile normalden fazla sinirlendim gerilim hiç düşmedi","stres",2,"manual_v1",0,0,"train","{}"
+
+18,"Dün gece sabaha kadar enerji patlamasıyla odamı topladım, bugün ise yatağımdan çıkmak bile ağır geliyor.","dün gece sabaha kadar enerji patlamasıyla odamı topladım bugün ise yatağımdan çıkmak bile ağır geliyor","bipolar",2,"manual_v1",0,0,"train","{}"
+19,"Bazen kendimi dünyanın en güçlü insanı gibi hissediyorum, ertesi gün hiçbir şeye gücüm kalmıyor.","bazen kendimi dünyanın en güçlü insanı gibi hissediyorum ertesi gün hiçbir şeye gücüm kalmıyor","bipolar",2,"manual_v1",0,0,"train","{}"
+20,"Bir gün içinde hem aşırı neşeli hem de aşırı çökmüş hissettiğim anlar oluyor, arası yok.","bir gün içinde hem aşırı neşeli hem de aşırı çökmüş hissettiğim anlar oluyor arası yok","bipolar",3,"manual_v1",0,0,"train","{}"
+21,"Plan yaparken kendimi uçsuz bucaksız hayallerde buluyorum, sonra ertesi gün hiçbirini yapmak istemiyorum.","plan yaparken kendimi uçsuz bucaksız hayallerde buluyorum sonra ertesi gün hiçbirini yapmak istemiyorum","bipolar",2,"manual_v1",0,0,"train","{}"
+
+22,"Bugün sabah erkenden kalktım, kahvaltı yapıp kısa bir yürüyüşe çıktım, kendimi oldukça dengeli hissediyorum.","bugün sabah erkenden kalktım kahvaltı yapıp kısa bir yürüyüşe çıktım kendimi oldukça dengeli hissediyorum","normal",1,"manual_v1",0,0,"train","{}"
+23,"Ders çalıştım, aralarda kahve molası verdim, gün normal tempoda geçti.","ders çalıştım aralarda kahve molası verdim gün normal tempoda geçti","normal",1,"manual_v1",0,0,"train","{}"
+24,"Arkadaşlarımla biraz sohbet ettim, sonra da sevdiğim diziyi izledim, keyifli ama sakin bir gündü.","arkadaşlarımla biraz sohbet ettim sonra da sevdiğim diziyi izledim keyifli ama sakin bir gündü","normal",1,"manual_v1",0,0,"train","{}"
+25,"Ne aşırı mutlu ne de çok üzgünüm, her şey olması gerektiği gibi ilerliyor gibi hissediyorum.","ne aşırı mutlu ne de çok üzgünüm her şey olması gerektiği gibi ilerliyor gibi hissediyorum","normal",1,"manual_v1",0,0,"train","_

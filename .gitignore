@@ -1,0 +1,61 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Virtual Environments =====
+venv/
+.venv/
+env/
+.env/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===== Model Dosyaları (GitHub'a çok büyük) =====
+# Not: Modelleri paylaşmak için Git LFS veya Hugging Face Hub kullanın
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
+*.onnx
+models/multitask-severity-3class/checkpoint-*/
+mood_journal/models/
+results/checkpoint-*/
+
+# ===== Django =====
+django_frontend/db.sqlite3
+django_frontend/media/
+journal.db
+
+# ===== Veri Dosyaları (büyük CSV'ler) =====
+# Temel veri dosyalarını dahil ediyoruz, 
+# ancak çok büyükse bunları da hariç tutabilirsiniz
+# mood_journal/data/*.csv
+
+# ===== Çıktılar =====
+outputs/
+mood_journal/outputs/
+
+# ===== Geçici / Log =====
+*.log
+*.tmp
+*.bak
+.ipynb_checkpoints/
+
+# ===== OS =====
+.DS_Store
+Desktop.ini
+Thumbs.db

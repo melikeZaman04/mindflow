@@ -1,0 +1,12 @@
+Error analysis: clinical test set misclassifications (sample)
+
+Limitations:
+- Clinical data is small (≈850 clinical samples total, ≈690 test combined; clinical subset smaller).
+- Part of the training data is synthetic; distribution mismatch risk exists.
+- Gray cases (borderline expressions) are under-represented.
+- High in-metrics do not guarantee robustness to different real-world distributions.
+
+Suggested next steps:
+- Manually review more misclassified clinical examples to build a hard-negative set.
+- Collect more labeled clinical examples focusing on borderline/ambiguous cases.
+- Evaluate model on external clinical datasets if available.
