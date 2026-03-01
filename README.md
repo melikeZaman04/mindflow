@@ -6,7 +6,8 @@
 
 *Yapay Zeka Destekli Türkçe Ruh Sağlığı Günlüğü*
 
-**v1.0.0 | 2025 | TÜBİTAK 2209-B**
+**v1.0.0 | 2025**
+
 
 ---
 
@@ -47,7 +48,7 @@
 
 ## 📋 Proje Özeti
 
-**MindFlow**, kullanıcıların günlük duygusal durumlarını yazılı olarak kaydedip, yapay zeka destekli NLP modeli ile otomatik olarak analiz eden bir web uygulamasıdır. TÜBİTAK 2209-B kapsamında geliştirilmiş bilimsel bir araştırma projesidir.
+**MindFlow**, kullanıcıların günlük duygusal durumlarını yazılı olarak kaydedip, yapay zeka destekli NLP modeli ile otomatik olarak analiz eden bir web uygulamasıdır. Bilimsel araştırma projesi olarak geliştirilmiştir.
 
 <div align="center">
 
@@ -289,21 +290,6 @@ Bu proje kapsamında aşağıdaki bilimsel çalışmalar yapılmıştır:
 
 ---
 
-## ⚠️ Önemli Uyarı
-
-> **Bu uygulama araştırma amaçlı geliştirilmiştir ve profesyonel bir tanı aracı DEĞİLDİR.**
-> Ruh sağlığı konusunda endişeleriniz varsa lütfen bir uzmana başvurun.
-
-| Hat | Numara | Açıklama |
-|-----|--------|----------|
-| 📞 **ALO 182** | `182` | Psikolojik Destek Hattı |
-| 🚑 **Acil Yardım** | `112` | Acil durum hattı |
-
----
-
-## 📄 Lisans
-
-Bu proje **TÜBİTAK 2209-B** Üniversite Öğrencileri Araştırma Projeleri Destek Programı kapsamında geliştirilmiştir.
 
 ---
 
@@ -311,6 +297,7 @@ Bu proje **TÜBİTAK 2209-B** Üniversite Öğrencileri Araştırma Projeleri De
 
 **MindFlow** · Yapay Zeka ile Ruh Sağlığı Takibi · 🇹🇷
 
-*TÜBİTAK 2209-B Destekli Araştırma Projesi*
+*Academic Research Project*
+
 
 </div>
