@@ -163,7 +163,7 @@ mindflow/
 
 ### 1. Depoyu klonlayın
 ```bash
-git clone https://github.com/KULLANICI_ADI/mindflow.git
+git clone https://github.com/melikeZaman04/mindflow.git
 cd mindflow
 ```
 
